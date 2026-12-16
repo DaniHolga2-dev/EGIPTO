@@ -1,0 +1,172 @@
+
+[
+    {
+        "clave": "nilo",
+        "orden": 1,
+        "pin": [18.5, 66.8],
+        "imagen": "img/territorios/nilo-dia.webp",
+        "nombre": "El Templo de la Palabra",
+        "habilidad": "Comunicación consciente y escucha activa",
+        "canon": "actio",
+        "texto": "Descubre el poder de escuchar antes de hablar.",
+        "maestro": {
+            "nombre": "Ptahhotep",
+            "frase": "La sabiduría comienza escuchando."
+        },
+        "insignia": {
+            "nombre": "Papiro de la Sabiduría",
+            "descripcion": "Domina los fundamentos de la comunicación."
+        },
+        "sitios": {
+            "estatua": {
+                "nombre": "El Coloso del Sabio",
+                "frase": "Descubre los fundamentos de la comunicación.",
+                "pin": [10, 34]
+            },
+            "biblioteca": {
+                "nombre": "La Casa de la Sabiduría",
+                "frase": "Amplía tus conocimientos.",
+                "pin": [37, 32]
+            },
+            "arena": {
+                "nombre": "El Mercado de las Palabras",
+                "frase": "Pon a prueba tus habilidades.",
+                "pin": [38, 53]
+            },
+            "anfiteatro": {
+                "nombre": "El Embarcadero del Nilo",
+                "frase": "Entrena tu voz.",
+                "pin": [24, 78]
+            },
+            "oraculo": {
+                "nombre": "El Sicómoro del Sabio",
+                "frase": "Descubre consejos para comunicar mejor.",
+                "pin": [68, 61]
+            },
+            "puerta": {
+                "nombre": "El Consejo de los Visires",
+                "frase": "Enfréntate a FIERA.",
+                "pin": [89, 43]
+            },
+            "templo": {
+                "nombre": "El Sello de Ptahhotep",
+                "frase": "Demuestra lo que has aprendido.",
+                "pin": [74, 20]
+            }
+        }
+    },
+    {
+        "clave": "anubis",
+        "orden": 2,
+        "pin": [86, 54],
+        "imagen": "img/territorios/anubis-dia.webp",
+        "nombre": "La Arena de Anubis",
+        "habilidad": "Seguridad y gestión del miedo escénico",
+        "canon": "actio",
+        "texto": "Enfréntate a tus miedos y encuentra tu voz.",
+        "maestro": {
+            "nombre": "Anubis",
+            "frase": "El valor nace cuando decides avanzar."
+        },
+        "insignia": {
+            "nombre": "Guardián del Valor",
+            "descripcion": "Aprende a controlar el miedo escénico."
+        },
+        "sitios": {}
+    },
+    {
+        "clave": "thot",
+        "orden": 3,
+        "pin": [48, 26],
+        "imagen": "img/territorios/thot-dia.webp",
+        "nombre": "La Casa de la Vida",
+        "habilidad": "Construcción y estructura del discurso",
+        "canon": "dispositio",
+        "texto": "Ordena tus ideas y construye grandes discursos.",
+        "maestro": {
+            "nombre": "Thot",
+            "frase": "Cada palabra tiene su lugar."
+        },
+        "insignia": {
+            "nombre": "Pluma de Thot",
+            "descripcion": "Domina la estructura del discurso."
+        },
+        "sitios": {}
+    },
+    {
+        "clave": "hatshepsut",
+        "orden": 4,
+        "pin": [64, 43],
+        "imagen": "img/territorios/hatshepsut-dia.webp",
+        "nombre": "El Palacio de Hatshepsut",
+        "habilidad": "Persuasión y liderazgo",
+        "canon": "inventio",
+        "texto": "Aprende a inspirar y convencer mediante la palabra.",
+        "maestro": {
+            "nombre": "Hatshepsut",
+            "frase": "Liderar es conseguir que otros quieran avanzar contigo."
+        },
+        "insignia": {
+            "nombre": "Cetro de la Persuasión",
+            "descripcion": "Desarrolla tu capacidad de liderazgo."
+        },
+        "sitios": {}
+    },
+    {
+        "clave": "imhotep",
+        "orden": 5,
+        "pin": [88.6, 26.5],
+        "imagen": "img/territorios/imhotep-dia.webp",
+        "nombre": "La Escuela de los Escribas",
+        "habilidad": "Claridad, síntesis y divulgación",
+        "canon": "elocutio",
+        "texto": "Transforma ideas complejas en mensajes sencillos.",
+        "maestro": {
+            "nombre": "Imhotep",
+            "frase": "El conocimiento crece cuando se comparte."
+        },
+        "insignia": {
+            "nombre": "Cálamo del Conocimiento",
+            "descripcion": "Aprende a comunicar con claridad."
+        },
+        "sitios": {}
+    },
+    {
+        "clave": "maat",
+        "orden": 6,
+        "pin": [70.7, 15],
+        "imagen": "img/territorios/maat-dia.webp",
+        "nombre": "El Santuario de la Esfinge",
+        "habilidad": "Pensamiento crítico, argumentación y debate",
+        "canon": "inventio",
+        "texto": "Encuentra el equilibrio entre la razón y la palabra.",
+        "maestro": {
+            "nombre": "Maat",
+            "frase": "La verdad necesita argumentos, no imposiciones."
+        },
+        "insignia": {
+            "nombre": "Balanza de la Verdad",
+            "descripcion": "Domina la argumentación y el pensamiento crítico."
+        },
+        "sitios": {}
+    },
+    {
+        "clave": "ramses",
+        "orden": 7,
+        "pin": [85, 8],
+        "imagen": "img/territorios/ramses-dia.webp",
+        "nombre": "Las Pirámides de la Elocuencia",
+        "habilidad": "Dominio integral de la oratoria",
+        "canon": "actio",
+        "texto": "Demuestra todo lo aprendido durante tu viaje.",
+        "maestro": {
+            "nombre": "Ramsés II",
+            "frase": "Las grandes palabras construyen grandes legados."
+        },
+        "insignia": {
+            "nombre": "Pirámide de la Elocuencia",
+            "descripcion": "Completa tu formación como orador."
+        },
+        "sitios": {}
+    }
+]

@@ -1,0 +1,50 @@
+
+{
+    "titulo": "Antiguo Egipto",
+    "subtitulo": "Centro de entrenamiento",
+    "mapa": {
+        "amanecer": "img/mapa/eg-mapa-amanecer.webp",
+        "dia": "img/mapa/eg-mapa-dia.webp",
+        "atardecer": "img/mapa/eg-mapa-atardecer.webp",
+        "noche": "img/mapa/eg-mapa-noche.webp"
+    },
+    "textos": {
+        "volver": "Volver al mapa",
+        "maestro": "Tu maestro",
+        "insignia": "Insignia del territorio",
+        "territorio": "TERRITORIO",
+        "de": "DE",
+        "enDesarrollo": "Territorio en desarrollo.",
+        "error": "Error al cargar Egipto."
+    },
+    "tipos": {
+        "estatua": {
+            "icono": "🗿",
+            "nombre": "Vídeos"
+        },
+        "biblioteca": {
+            "icono": "📜",
+            "nombre": "Recursos"
+        },
+        "arena": {
+            "icono": "🎮",
+            "nombre": "Juegos sin voz"
+        },
+        "anfiteatro": {
+            "icono": "🎙️",
+            "nombre": "Juegos con voz"
+        },
+        "oraculo": {
+            "icono": "🌴",
+            "nombre": "Consejos"
+        },
+        "puerta": {
+            "icono": "⚔️",
+            "nombre": "Careo"
+        },
+        "templo": {
+            "icono": "🏛️",
+            "nombre": "Examen final"
+        }
+    }
+}
