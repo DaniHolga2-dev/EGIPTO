@@ -1,0 +1,92 @@
+
+{
+    "textos": {
+        "videoPendiente": "Vídeo pendiente de incorporar.",
+        "leerRecurso": "Leer contenido",
+        "abrirDocumento": "Abrir documento",
+        "descargarDocumento": "Descargar PDF",
+        "recursoPendiente": "Documento pendiente de incorporar."
+    },
+    "sitios": {
+        "estatua": {
+            "descripcion": "Propuesta de contenidos sobre comunicación consciente y escucha activa, pendiente de validación.",
+            "videos": [
+                {
+                    "titulo": "Escuchar antes de hablar",
+                    "descripcion": "Introducción a la escucha activa.",
+                    "archivo": null
+                },
+                {
+                    "titulo": "Comprender a nuestro interlocutor",
+                    "descripcion": "La atención y las preguntas para comprender mejor.",
+                    "archivo": null
+                },
+                {
+                    "titulo": "Responder de forma consciente",
+                    "descripcion": "Cómo preparar una respuesta respetuosa.",
+                    "archivo": null
+                }
+            ]
+        },
+        "biblioteca": {
+            "descripcion": "Explora los conocimientos que guarda la Casa de la Sabiduría y aprende a comunicarte de forma consciente.",
+            "recursos": [
+                {
+                    "titulo": "Los fundamentos de la escucha activa",
+                    "categoria": "Comunicación",
+                    "tipo": "Guía de lectura",
+                    "duracion": "3 min de lectura",
+                    "descripcion": "Descubre la diferencia entre oír y escuchar.",
+                    "contenido": [
+                        "Escuchar activamente significa prestar atención a lo que otra persona nos comunica, intentando comprender tanto sus palabras como su intención.",
+                        "Para practicar la escucha activa, evita interrumpir, presta atención al interlocutor y formula preguntas cuando necesites aclarar alguna idea.",
+                        "Antes de responder, intenta resumir mentalmente lo que has escuchado. Esto te ayudará a comprender mejor el mensaje."
+                    ],
+                    "archivo": null
+                },
+                {
+                    "titulo": "El lenguaje no verbal",
+                    "categoria": "Expresión corporal",
+                    "tipo": "Material formativo",
+                    "duracion": "3 min de lectura",
+                    "descripcion": "Aprende a reconocer la importancia de los gestos, la postura y la expresión facial.",
+                    "contenido": [
+                        "La comunicación no depende únicamente de las palabras. Nuestra postura, nuestros gestos y nuestras expresiones también transmiten información.",
+                        "Una postura relajada y una expresión atenta pueden facilitar la comunicación.",
+                        "Recuerda que un mismo gesto puede tener diferentes significados dependiendo de la persona, la cultura y el contexto."
+                    ],
+                    "archivo": null
+                },
+                {
+                    "titulo": "El arte de formular preguntas",
+                    "categoria": "Escucha activa",
+                    "tipo": "Guía práctica",
+                    "duracion": "2 min de lectura",
+                    "descripcion": "Utiliza las preguntas para comprender mejor a los demás.",
+                    "contenido": [
+                        "Las preguntas abiertas permiten que nuestro interlocutor explique sus ideas con mayor libertad.",
+                        "En lugar de preguntar únicamente si algo ha salido bien, podemos preguntar cómo ha sido la experiencia.",
+                        "Formula preguntas con respeto, evita anticipar las respuestas y deja tiempo suficiente para que la otra persona pueda expresarse."
+                    ],
+                    "archivo": null
+                }
+            ]
+        },
+        "arena": {
+            "descripcion": "Ponte en la piel de un escriba egipcio y demuestra tu capacidad para comprender los encargos de los comerciantes.",
+            "juego": "mercader"
+        },
+        "anfiteatro": {
+            "aviso": "Actividad en desarrollo."
+        },
+        "oraculo": {
+            "aviso": "Actividad en desarrollo."
+        },
+        "puerta": {
+            "aviso": "Actividad en desarrollo."
+        },
+        "templo": {
+            "aviso": "Actividad en desarrollo."
+        }
+    }
+}

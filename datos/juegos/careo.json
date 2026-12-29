@@ -1,0 +1,303 @@
+{
+    "titulo": "El Consejo de los Visires",
+    "descripcion": "Enfréntate a FIERA y demuestra tu capacidad para argumentar, escuchar y defender tus ideas.",
+    "rival": {
+        "nombre": "FIERA",
+        "icono": "🦁",
+        "imagen": "img/personajes/fiera.webp"
+    },
+    "configuracion": {
+        "turnos": 4,
+        "segundosPorTurno": 60,
+        "segundosPorNivel": {
+            "1": 60,
+            "2": 60,
+            "3": 120
+        },
+        "esperaSimuladaMs": 1500,
+        "palabraVictoria": "GANO"
+    },
+    "textos": {
+        "elegirNivel": "Selecciona un careo",
+        "elegirPregunta": "Selecciona una pregunta",
+        "elegirCategoria": "Selecciona una categoría",
+        "iniciar": "Comenzar careo",
+        "turno": "Turno",
+        "de": "de",
+        "pregunta": "Pregunta del debate",
+        "postura": "Elige tu postura",
+        "aFavor": "A favor",
+        "enContra": "En contra",
+        "tiempo": "Tiempo restante",
+        "respuesta": "Escribe tu argumento",
+        "placeholder": "Expón tus ideas de forma clara y respetuosa...",
+        "enviar": "Enviar argumento",
+        "pensando": "FIERA está preparando su respuesta...",
+        "continuar": "Continuar",
+        "verResultado": "Ver resultado",
+        "resultado": "Resultado del careo",
+        "victoria": "¡Has ganado el careo!",
+        "derrota": "No has superado el careo.",
+        "reintentar": "Volver a intentarlo",
+        "finalizar": "Finalizar",
+        "argumentacion": "Argumentación",
+        "refutacion": "Refutación",
+        "evidencias": "Evidencias",
+        "claridad": "Claridad",
+        "error": "No se ha podido completar la operación.",
+        "simulacion": "Modo de prueba: las respuestas y puntuaciones son simuladas.",
+        "tiempoAgotado": "Se ha agotado el tiempo.",
+        "respuestaVacia": "No se ha presentado ningún argumento.",
+        "superado": "Superado",
+        "disponible": "Disponible",
+        "bloqueado": "Bloqueado",
+        "desbloqueado": "Has desbloqueado el careo",
+        "todosSuperados": "¡Has superado los tres careos!",
+        "eleccionAutomatica": "FIERA seleccionará la categoría, la pregunta y tu postura.",
+        "instrucciones": "Instrucciones del careo",
+        "tuTurno": "Tu turno",
+        "turnoFiera": "Turno de FIERA",
+        "tuPostura": "Tu postura",
+        "posturaFiera": "Postura de FIERA",
+        "tuArgumento": "Tu argumento",
+        "argumentoFiera": "Argumento de FIERA",
+        "replicaFiera": "Réplica de FIERA",
+        "historialDebate": "Historial del debate",
+        "escuchaFiera": "Lee atentamente los argumentos de FIERA antes de continuar.",
+        "prepararReplica": "Responde a los argumentos de FIERA sin abandonar tu postura.",
+        "argumentoEnviado": "Tu argumento se ha registrado correctamente.",
+        "debateFinalizado": "Han terminado las cuatro intervenciones del debate.",
+        "reglaPostura": "Mantendrás la misma postura durante todo el debate.",
+        "reglaTurnos": "El debate consta de dos intervenciones del alumno y dos intervenciones de FIERA.",
+        "reglaTiempo": "El temporizador se activa durante tus intervenciones.",
+        "reglaRival": "FIERA defenderá siempre la postura contraria a la tuya."
+    },
+    "niveles": [
+        {
+            "id": 1,
+            "nombre": "Principiante",
+            "icono": "🥉",
+            "descripcion": "Elige la pregunta que quieres debatir y selecciona tu postura a favor o en contra."
+        },
+        {
+            "id": 2,
+            "nombre": "Intermedio",
+            "icono": "🥈",
+            "descripcion": "Elige una categoría y tu postura. FIERA seleccionará la pregunta del debate."
+        },
+        {
+            "id": 3,
+            "nombre": "Avanzado",
+            "icono": "🥇",
+            "descripcion": "FIERA seleccionará la categoría, la pregunta y tu postura. Dispondrás de dos minutos por intervención."
+        }
+    ],
+    "turnos": [
+        {
+            "id": 1,
+            "nombre": "Exposición a favor",
+            "postura": "favor",
+            "tipo": "exposicion",
+            "instruccion": "Presenta argumentos que defiendan la propuesta."
+        },
+        {
+            "id": 2,
+            "nombre": "Exposición en contra",
+            "postura": "contra",
+            "tipo": "exposicion",
+            "instruccion": "Presenta argumentos contrarios a la propuesta."
+        },
+        {
+            "id": 3,
+            "nombre": "Réplica a favor",
+            "postura": "favor",
+            "tipo": "replica",
+            "instruccion": "Responde a los argumentos contrarios y refuerza tu postura."
+        },
+        {
+            "id": 4,
+            "nombre": "Réplica en contra",
+            "postura": "contra",
+            "tipo": "replica",
+            "instruccion": "Refuta los argumentos favorables y presenta tu conclusión."
+        }
+    ],
+    "territorios": {
+        "nilo": {
+            "categorias": [
+                {
+                    "id": "escucha",
+                    "nombre": "Escucha activa",
+                    "preguntas": [
+                        {
+                            "id": "escucha-1",
+                            "texto": "¿Es más importante escuchar que hablar?",
+                            "respuestasFiera": {
+                                "favor": {
+                                    "exposicion": "Escuchar es más importante que hablar porque nos permite comprender las necesidades, emociones e ideas de los demás. Sin una escucha adecuada, nuestras palabras pueden resultar irrelevantes o generar malentendidos. Antes de ofrecer una solución, debemos comprender el problema.",
+                                    "replica": "Hablar es necesario para transmitir nuestras ideas, pero hacerlo sin comprender previamente al interlocutor reduce la eficacia de la comunicación. La escucha proporciona la información necesaria para construir argumentos útiles y responder con criterio."
+                                },
+                                "contra": {
+                                    "exposicion": "Escuchar y hablar son capacidades complementarias. Considerar que escuchar es siempre más importante puede llevarnos a infravalorar la expresión de nuestras necesidades. En situaciones de emergencia, por ejemplo, comunicar una advertencia puede ser más importante que escuchar.",
+                                    "replica": "Comprender al interlocutor es fundamental, pero la comunicación también exige expresar ideas, establecer límites y defender nuestros derechos. No existe una superioridad universal de la escucha sobre la palabra. Su importancia depende de cada situación."
+                                }
+                            }
+                        },
+                        {
+                            "id": "escucha-2",
+                            "texto": "¿Debemos dejar siempre que los demás terminen de hablar antes de intervenir?",
+                            "respuestasFiera": {
+                                "favor": {
+                                    "exposicion": "Permitir que los demás terminen de hablar demuestra respeto y facilita la comprensión completa de sus argumentos. Interrumpir puede provocar frustración y hacer que perdamos información importante. Una conversación ordenada beneficia a todos los participantes.",
+                                    "replica": "Aunque puedan existir situaciones excepcionales, esperar a que el interlocutor termine debe ser la norma general. La paciencia y el respeto permiten que cada persona exprese sus ideas sin sentirse ignorada."
+                                },
+                                "contra": {
+                                    "exposicion": "No siempre debemos esperar a que otra persona termine de hablar. Una interrupción respetuosa puede servir para aclarar un malentendido, evitar un peligro o impedir que una conversación se convierta en un monólogo. El contexto determina cuándo intervenir.",
+                                    "replica": "Respetar los turnos es importante, pero convertirlo en una obligación absoluta limita la comunicación. Una pregunta breve y educada puede mejorar la comprensión y evitar que el interlocutor continúe desarrollando una idea equivocada."
+                                }
+                            }
+                        },
+                        {
+                            "id": "escucha-3",
+                            "texto": "¿Escuchar es la mejor manera de resolver un conflicto?",
+                            "respuestasFiera": {
+                                "favor": {
+                                    "exposicion": "La escucha activa permite descubrir las causas reales de un conflicto. Muchas discusiones surgen porque las personas se sienten incomprendidas. Escuchar reduce la tensión y facilita la búsqueda de soluciones que tengan en cuenta las necesidades de ambas partes.",
+                                    "replica": "Las soluciones prácticas son necesarias, pero difícilmente serán eficaces si desconocemos el origen del problema. Escuchar constituye una base fundamental para negociar, comprender y alcanzar acuerdos duraderos."
+                                },
+                                "contra": {
+                                    "exposicion": "Escuchar ayuda a comprender un conflicto, pero no siempre permite resolverlo. Algunos problemas requieren decisiones firmes, mediación profesional o medidas concretas. Comprender las necesidades de ambas partes no garantiza que exista una solución compatible.",
+                                    "replica": "La escucha puede reducir la tensión, pero no sustituye a la acción. Cuando existen intereses incompatibles o una situación de injusticia, establecer límites y tomar decisiones puede resultar más eficaz que continuar escuchando."
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "id": "comunicacion",
+                    "nombre": "Comunicación consciente",
+                    "preguntas": [
+                        {
+                            "id": "comunicacion-1",
+                            "texto": "¿Es mejor decir siempre lo que pensamos?",
+                            "respuestasFiera": {
+                                "favor": {
+                                    "exposicion": "Expresar lo que pensamos favorece la honestidad, la confianza y la autenticidad. Ocultar nuestras opiniones puede generar resentimiento y malentendidos. Si comunicamos nuestras ideas con respeto y empatía, la sinceridad puede fortalecer nuestras relaciones.",
+                                    "replica": "El riesgo de incomodar a otra persona no justifica ocultar sistemáticamente nuestras opiniones. Podemos adaptar nuestras palabras y elegir el momento adecuado sin renunciar a la sinceridad. La comunicación honesta permite afrontar los problemas antes de que empeoren."
+                                },
+                                "contra": {
+                                    "exposicion": "Decir siempre lo que pensamos no es necesariamente positivo. Algunas opiniones pueden ser innecesarias, perjudiciales o estar basadas en prejuicios. La comunicación consciente exige valorar el momento, el contexto y las consecuencias de nuestras palabras. En ocasiones, guardar silencio es una muestra de empatía y madurez.",
+                                    "replica": "La sinceridad es una virtud, pero no obliga a expresar cada pensamiento. Podemos ser honestos sin verbalizar opiniones que no aportan nada positivo. Elegir qué decir y cuándo hacerlo demuestra autocontrol y responsabilidad hacia los demás."
+                                }
+                            }
+                        },
+                        {
+                            "id": "comunicacion-2",
+                            "texto": "¿Es preferible guardar silencio antes que dar una respuesta precipitada?",
+                            "respuestasFiera": {
+                                "favor": {
+                                    "exposicion": "Guardar silencio durante unos instantes permite reflexionar y organizar nuestras ideas. Las respuestas precipitadas pueden estar condicionadas por emociones intensas y provocar conflictos innecesarios. Una pausa favorece una comunicación más consciente.",
+                                    "replica": "Responder rápidamente no garantiza responder correctamente. Una breve pausa puede evitar errores, mejorar la claridad del mensaje y reducir las consecuencias de una reacción impulsiva."
+                                },
+                                "contra": {
+                                    "exposicion": "Guardar silencio no siempre es la mejor opción. Existen situaciones en las que responder inmediatamente resulta necesario para evitar un peligro, defender a otra persona o aclarar un malentendido. La capacidad de reaccionar con rapidez también forma parte de una comunicación eficaz.",
+                                    "replica": "Reflexionar es importante, pero un silencio excesivo puede interpretarse como indiferencia o falta de compromiso. Debemos aprender a responder con rapidez y criterio cuando las circunstancias lo requieren."
+                                }
+                            }
+                        },
+                        {
+                            "id": "comunicacion-3",
+                            "texto": "¿Son los gestos tan importantes como las palabras?",
+                            "respuestasFiera": {
+                                "favor": {
+                                    "exposicion": "Los gestos, las expresiones faciales y la postura corporal transmiten emociones e intenciones que complementan nuestras palabras. Una misma frase puede adquirir significados diferentes dependiendo del lenguaje no verbal. Por eso debemos prestar atención a ambos canales.",
+                                    "replica": "Las palabras aportan información, pero los gestos ayudan a interpretar cómo se transmite esa información. Una comunicación eficaz requiere coherencia entre el mensaje verbal y el comportamiento corporal."
+                                },
+                                "contra": {
+                                    "exposicion": "Aunque los gestos aportan información, las palabras permiten expresar ideas complejas con mayor precisión. Además, el significado de muchos gestos depende de la cultura y del contexto. En determinados ámbitos, como una explicación técnica, el lenguaje verbal tiene mayor relevancia.",
+                                    "replica": "El lenguaje corporal puede complementar un mensaje, pero también puede interpretarse de manera equivocada. Las palabras permiten aclarar intenciones y transmitir conceptos que difícilmente podrían expresarse únicamente mediante gestos."
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "id": "convivencia",
+                    "nombre": "Respeto y convivencia",
+                    "preguntas": [
+                        {
+                            "id": "convivencia-1",
+                            "texto": "¿Debemos respetar todas las opiniones aunque no estemos de acuerdo?",
+                            "respuestasFiera": {
+                                "favor": {
+                                    "exposicion": "Escuchar las opiniones diferentes con respeto favorece la convivencia y el intercambio de ideas. Respetar a quien expresa una opinión no significa aceptarla como verdadera. Podemos cuestionar sus argumentos sin recurrir a insultos ni ataques personales.",
+                                    "replica": "Las opiniones pueden ser criticadas y refutadas mediante argumentos. Sin embargo, mantener una actitud respetuosa hacia las personas facilita el diálogo y evita que las diferencias se conviertan en enfrentamientos personales."
+                                },
+                                "contra": {
+                                    "exposicion": "No todas las opiniones merecen la misma consideración. Algunas pueden promover la discriminación, justificar la violencia o basarse en información falsa. Debemos respetar la dignidad de las personas, pero eso no implica validar todas sus ideas.",
+                                    "replica": "La convivencia no exige aceptar cualquier planteamiento. Cuestionar con firmeza las opiniones perjudiciales es necesario para proteger los derechos de los demás. El respeto hacia las personas debe distinguirse de la aceptación de sus argumentos."
+                                }
+                            }
+                        },
+                        {
+                            "id": "convivencia-2",
+                            "texto": "¿Es más importante llegar a un acuerdo que ganar una discusión?",
+                            "respuestasFiera": {
+                                "favor": {
+                                    "exposicion": "Llegar a un acuerdo permite resolver problemas y mantener relaciones constructivas. Ganar una discusión puede satisfacer nuestro orgullo, pero no necesariamente mejora la situación. La cooperación facilita soluciones que benefician a todas las partes.",
+                                    "replica": "Una discusión no debería convertirse únicamente en una competición. Cuando buscamos comprender y colaborar, aumentamos las posibilidades de encontrar soluciones duraderas sin deteriorar nuestras relaciones."
+                                },
+                                "contra": {
+                                    "exposicion": "Alcanzar un acuerdo no siempre debe ser el objetivo principal. En cuestiones relacionadas con la verdad, la justicia o los derechos fundamentales, ceder para evitar una discusión puede conducir a decisiones perjudiciales. Defender una postura bien fundamentada también es necesario.",
+                                    "replica": "Un acuerdo no garantiza que la solución sea justa o correcta. En ocasiones, demostrar que un argumento es erróneo resulta más importante que alcanzar un consenso que perpetúe el problema."
+                                }
+                            }
+                        },
+                        {
+                            "id": "convivencia-3",
+                            "texto": "¿Puede el diálogo resolver cualquier conflicto?",
+                            "respuestasFiera": {
+                                "favor": {
+                                    "exposicion": "El diálogo permite conocer diferentes perspectivas, reducir la tensión y explorar alternativas. Incluso en conflictos complejos, la comunicación puede facilitar negociaciones y acercar posiciones aparentemente incompatibles. Debe ser nuestra primera herramienta para buscar soluciones.",
+                                    "replica": "Aunque el diálogo pueda necesitar el apoyo de otras medidas, sigue siendo una herramienta esencial para construir acuerdos. Renunciar a la comunicación reduce las posibilidades de comprender el conflicto y encontrar una salida pacífica."
+                                },
+                                "contra": {
+                                    "exposicion": "El diálogo no puede resolver todos los conflictos por sí solo. Cuando una de las partes actúa de mala fe, rechaza cualquier acuerdo o ejerce violencia, pueden ser necesarias medidas legales, protección o intervención externa. Dialogar requiere una disposición mínima de ambas partes.",
+                                    "replica": "La comunicación es valiosa, pero no garantiza una solución. Existen situaciones en las que continuar negociando puede prolongar una injusticia. Debemos reconocer los límites del diálogo y recurrir a otras herramientas cuando sea necesario."
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    "simulacion": {
+        "respuestas": [
+            "Existe otra perspectiva desde la que podemos analizar esta cuestión. No debemos olvidar la importancia del contexto.",
+            "Tu planteamiento puede ser válido en determinadas situaciones, pero también debemos considerar sus posibles inconvenientes.",
+            "Para defender una postura es importante aportar ejemplos y evidencias que respalden nuestros argumentos.",
+            "Ambas posiciones presentan aspectos interesantes. Una buena conclusión debe valorar los argumentos expuestos durante el debate."
+        ],
+        "victoria": {
+            "gana": true,
+            "notas": {
+                "argumentacion": 85,
+                "refutacion": 80,
+                "evidencias": 75,
+                "claridad": 90
+            },
+            "veredicto": "Victoria de prueba. Has activado correctamente el resultado favorable del conector simulado."
+        },
+        "derrota": {
+            "gana": false,
+            "notas": {
+                "argumentacion": 50,
+                "refutacion": 45,
+                "evidencias": 40,
+                "claridad": 60
+            },
+            "veredicto": "Derrota de prueba. El resultado no representa una evaluación real de tus argumentos."
+        }
+    }
+}

@@ -1,0 +1,100 @@
+{
+    "titulo": "El mercader de los papiros",
+    "descripcion": "Comprende los encargos de los comerciantes y entrega las mercancías adecuadas.",
+    "comerciante": {
+        "nombre": "El comerciante",
+        "icono": "👳"
+    },
+    "iconoFinal": "🏆",
+    "textos": {
+        "ronda": "Ronda",
+        "puntos": "Puntos",
+        "encargo": "Encargo del comerciante",
+        "seleccionar": "Selecciona las mercancías solicitadas.",
+        "entregar": "Entregar mercancías",
+        "acierto": "¡Encargo completado!",
+        "error": "Revisa el mensaje y vuelve a intentarlo.",
+        "continuar": "Continuar",
+        "final": "¡Mercado completado!",
+        "resultado": "Aciertos al primer intento",
+        "reiniciar": "Volver a jugar"
+    },
+    "objetos": [
+        {
+            "id": "trigo",
+            "nombre": "Trigo",
+            "icono": "🌾"
+        },
+        {
+            "id": "lino",
+            "nombre": "Lino",
+            "icono": "🧵"
+        },
+        {
+            "id": "aceite",
+            "nombre": "Aceite",
+            "icono": "🏺"
+        },
+        {
+            "id": "agua",
+            "nombre": "Agua",
+            "icono": "💧"
+        },
+        {
+            "id": "papiro",
+            "nombre": "Papiro",
+            "icono": "📜"
+        },
+        {
+            "id": "fruta",
+            "nombre": "Fruta",
+            "icono": "🍇"
+        }
+    ],
+    "rondas": {
+        "adulto": [
+            {
+                "mensaje": "Necesito trigo para preparar pan y aceite para encender las lámparas.",
+                "correctos": ["trigo", "aceite"]
+            },
+            {
+                "mensaje": "Los trabajadores necesitan agua y los sastres necesitan lino.",
+                "correctos": ["agua", "lino"]
+            },
+            {
+                "mensaje": "Trae trigo para la cocina y lino para los sastres. Tenemos suficiente aceite.",
+                "correctos": ["trigo", "lino"]
+            },
+            {
+                "mensaje": "El escriba necesita papiro y aceite para iluminar su mesa. Los trabajadores ya tienen agua.",
+                "correctos": ["papiro", "aceite"]
+            },
+            {
+                "mensaje": "Primero pensé comprar trigo, pero ya tenemos suficiente. Necesito fruta, agua y papiro.",
+                "correctos": ["fruta", "agua", "papiro"]
+            }
+        ],
+        "infantil": [
+            {
+                "mensaje": "Quiero trigo para hacer pan.",
+                "correctos": ["trigo"]
+            },
+            {
+                "mensaje": "Tengo sed. Necesito agua.",
+                "correctos": ["agua"]
+            },
+            {
+                "mensaje": "Necesito fruta y trigo.",
+                "correctos": ["fruta", "trigo"]
+            },
+            {
+                "mensaje": "Quiero escribir en un papiro y beber agua.",
+                "correctos": ["papiro", "agua"]
+            },
+            {
+                "mensaje": "Tengo trigo. Ahora necesito lino y aceite.",
+                "correctos": ["lino", "aceite"]
+            }
+        ]
+    }
+}

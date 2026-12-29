@@ -1,0 +1,373 @@
+{
+    "territorio": "nilo",
+    "titulo": "El Sello de Ptahhotep",
+    "subtitulo": "Examen final del territorio",
+    "descripcion": "Demuestra lo que has aprendido sobre comunicación consciente y escucha activa para conseguir el Papiro de la Sabiduría.",
+    "configuracion": {
+        "totalPreguntas": 12,
+        "minimoAciertos": 9,
+        "maximoIntentos": 3,
+        "periodoIntentosHoras": 24,
+        "limiteTiempo": null,
+        "mezclarPreguntas": true,
+        "mezclarRespuestas": true
+    },
+    "recompensa": {
+        "nombre": "Papiro de la Sabiduría",
+        "niveles": [
+            {
+                "nivel": "bronce",
+                "nombre": "Bronce",
+                "minimo": 9,
+                "maximo": 10
+            },
+            {
+                "nivel": "plata",
+                "nombre": "Plata",
+                "minimo": 11,
+                "maximo": 11
+            },
+            {
+                "nivel": "oro",
+                "nombre": "Oro",
+                "minimo": 12,
+                "maximo": 12
+            }
+        ]
+    },
+    "textos": {
+        "comenzar": "Comenzar examen",
+        "continuar": "Continuar",
+        "anterior": "Pregunta anterior",
+        "siguiente": "Siguiente pregunta",
+        "finalizar": "Finalizar examen",
+        "pregunta": "Pregunta",
+        "de": "de",
+        "intentosDisponibles": "Intentos disponibles",
+        "sinIntentos": "Has agotado tus intentos disponibles.",
+        "proximoIntento": "Próximo intento disponible en",
+        "seleccionarRespuesta": "Selecciona una respuesta.",
+        "preguntasPendientes": "Todavía tienes preguntas sin responder.",
+        "confirmarFinalizacion": "¿Quieres finalizar el examen?",
+        "confirmarSalida": "Si abandonas el examen, perderás este intento.",
+        "resultado": "Resultado del examen",
+        "aciertos": "Respuestas correctas",
+        "errores": "Respuestas incorrectas",
+        "aprobado": "¡Has superado el examen!",
+        "suspendido": "Todavía no has superado el examen.",
+        "mensajeAprobado": "Has demostrado tus conocimientos sobre la comunicación consciente y la escucha activa.",
+        "mensajeSuspendido": "Repasa las enseñanzas de Ptahhotep y vuelve a intentarlo.",
+        "revisarRespuestas": "Revisar respuestas",
+        "respuestaCorrecta": "Respuesta correcta",
+        "tuRespuesta": "Tu respuesta",
+        "volverIntentar": "Volver a intentarlo",
+        "volverTerritorio": "Volver al territorio",
+        "insigniaConseguida": "¡Has conseguido el Papiro de la Sabiduría!",
+        "careosPendientes": "Debes superar los tres careos para conseguir la insignia.",
+        "territorioDesbloqueado": "¡Has desbloqueado un nuevo territorio!",
+        "examenCompletado": "Examen superado",
+        "errorGuardado": "No se ha podido guardar el resultado."
+    },
+    "preguntas": [
+        {
+            "id": "nilo-01",
+            "categoria": "Escucha activa",
+            "enunciado": "¿Qué significa escuchar activamente?",
+            "opciones": [
+                {
+                    "id": "a",
+                    "texto": "Oír las palabras sin prestar atención."
+                },
+                {
+                    "id": "b",
+                    "texto": "Prestar atención e intentar comprender el mensaje y la intención."
+                },
+                {
+                    "id": "c",
+                    "texto": "Preparar nuestra respuesta mientras habla la otra persona."
+                },
+                {
+                    "id": "d",
+                    "texto": "Estar siempre de acuerdo con nuestro interlocutor."
+                }
+            ],
+            "correcta": "b",
+            "explicacion": "La escucha activa consiste en prestar atención y comprender tanto las palabras como la intención del interlocutor."
+        },
+        {
+            "id": "nilo-02",
+            "categoria": "Comunicación consciente",
+            "enunciado": "Un comerciante está explicándote un problema. ¿Qué deberías hacer?",
+            "opciones": [
+                {
+                    "id": "a",
+                    "texto": "Interrumpirlo para ofrecerle una solución."
+                },
+                {
+                    "id": "b",
+                    "texto": "Cambiar de tema."
+                },
+                {
+                    "id": "c",
+                    "texto": "Dejar que termine y escuchar atentamente."
+                },
+                {
+                    "id": "d",
+                    "texto": "Responder antes de conocer todos los detalles."
+                }
+            ],
+            "correcta": "c",
+            "explicacion": "Dejar que la otra persona termine de hablar facilita la comprensión y demuestra respeto."
+        },
+        {
+            "id": "nilo-03",
+            "categoria": "Preguntas abiertas",
+            "enunciado": "¿Cuál de las siguientes es una pregunta abierta?",
+            "opciones": [
+                {
+                    "id": "a",
+                    "texto": "¿Cómo ha sido tu experiencia?"
+                },
+                {
+                    "id": "b",
+                    "texto": "¿Has terminado?"
+                },
+                {
+                    "id": "c",
+                    "texto": "¿Estás de acuerdo?"
+                },
+                {
+                    "id": "d",
+                    "texto": "¿Te encuentras bien?"
+                }
+            ],
+            "correcta": "a",
+            "explicacion": "Las preguntas abiertas permiten desarrollar una respuesta y expresar ideas con mayor libertad."
+        },
+        {
+            "id": "nilo-04",
+            "categoria": "Lenguaje no verbal",
+            "enunciado": "¿Qué elementos forman parte del lenguaje no verbal?",
+            "opciones": [
+                {
+                    "id": "a",
+                    "texto": "Únicamente las palabras."
+                },
+                {
+                    "id": "b",
+                    "texto": "Solo los textos escritos."
+                },
+                {
+                    "id": "c",
+                    "texto": "Únicamente las preguntas."
+                },
+                {
+                    "id": "d",
+                    "texto": "Los gestos, la postura y las expresiones faciales."
+                }
+            ],
+            "correcta": "d",
+            "explicacion": "Los gestos, las posturas y las expresiones faciales también transmiten información."
+        },
+        {
+            "id": "nilo-05",
+            "categoria": "Comprensión",
+            "enunciado": "¿Cómo puedes comprobar que has entendido correctamente a otra persona?",
+            "opciones": [
+                {
+                    "id": "a",
+                    "texto": "Dar por hecho que lo has entendido."
+                },
+                {
+                    "id": "b",
+                    "texto": "Resumir el mensaje con tus propias palabras y pedir confirmación."
+                },
+                {
+                    "id": "c",
+                    "texto": "Repetir tu propia opinión."
+                },
+                {
+                    "id": "d",
+                    "texto": "Evitar hacer preguntas."
+                }
+            ],
+            "correcta": "b",
+            "explicacion": "Reformular el mensaje y pedir confirmación ayuda a detectar posibles malentendidos."
+        },
+        {
+            "id": "nilo-06",
+            "categoria": "Comunicación consciente",
+            "enunciado": "Antes de responder a una pregunta complicada, ¿qué es recomendable?",
+            "opciones": [
+                {
+                    "id": "a",
+                    "texto": "Ordenar las ideas y elegir palabras claras."
+                },
+                {
+                    "id": "b",
+                    "texto": "Responder lo más rápido posible."
+                },
+                {
+                    "id": "c",
+                    "texto": "Elevar la voz."
+                },
+                {
+                    "id": "d",
+                    "texto": "Evitar escuchar la pregunta completa."
+                }
+            ],
+            "correcta": "a",
+            "explicacion": "Pensar antes de hablar permite construir respuestas más claras y respetuosas."
+        },
+        {
+            "id": "nilo-07",
+            "categoria": "Lenguaje no verbal",
+            "enunciado": "¿Un mismo gesto tiene siempre el mismo significado?",
+            "opciones": [
+                {
+                    "id": "a",
+                    "texto": "Sí, independientemente de la persona."
+                },
+                {
+                    "id": "b",
+                    "texto": "Sí, en todas las culturas."
+                },
+                {
+                    "id": "c",
+                    "texto": "No, puede variar según la persona, la cultura y el contexto."
+                },
+                {
+                    "id": "d",
+                    "texto": "Los gestos nunca transmiten información."
+                }
+            ],
+            "correcta": "c",
+            "explicacion": "El significado de los gestos puede variar dependiendo del contexto cultural y personal."
+        },
+        {
+            "id": "nilo-08",
+            "categoria": "Control de la voz",
+            "enunciado": "¿Qué debes hacer con la intensidad de tu voz durante una conversación?",
+            "opciones": [
+                {
+                    "id": "a",
+                    "texto": "Hablar siempre lo más alto posible."
+                },
+                {
+                    "id": "b",
+                    "texto": "Hablar siempre en susurros."
+                },
+                {
+                    "id": "c",
+                    "texto": "Aumentarla cada vez que alguien discrepe."
+                },
+                {
+                    "id": "d",
+                    "texto": "Adaptarla a la situación y al interlocutor."
+                }
+            ],
+            "correcta": "d",
+            "explicacion": "Controlar la intensidad de la voz permite adaptar nuestra comunicación a diferentes situaciones."
+        },
+        {
+            "id": "nilo-09",
+            "categoria": "Escucha activa",
+            "enunciado": "No has comprendido una parte del encargo de un comerciante. ¿Qué haces?",
+            "opciones": [
+                {
+                    "id": "a",
+                    "texto": "Inventar la información que falta."
+                },
+                {
+                    "id": "b",
+                    "texto": "Formular una pregunta para aclarar la información."
+                },
+                {
+                    "id": "c",
+                    "texto": "Ignorar esa parte del encargo."
+                },
+                {
+                    "id": "d",
+                    "texto": "Cambiar el encargo sin consultarlo."
+                }
+            ],
+            "correcta": "b",
+            "explicacion": "Preguntar cuando algo no está claro permite comprender mejor el mensaje y evitar errores."
+        },
+        {
+            "id": "nilo-10",
+            "categoria": "Comunicación consciente",
+            "enunciado": "Durante un careo, tu interlocutor expresa una opinión diferente a la tuya. ¿Cómo deberías actuar?",
+            "opciones": [
+                {
+                    "id": "a",
+                    "texto": "Interrumpirlo inmediatamente."
+                },
+                {
+                    "id": "b",
+                    "texto": "Descalificar su opinión."
+                },
+                {
+                    "id": "c",
+                    "texto": "Escuchar sus argumentos y defender tu postura con respeto."
+                },
+                {
+                    "id": "d",
+                    "texto": "Gritar para imponer tu punto de vista."
+                }
+            ],
+            "correcta": "c",
+            "explicacion": "Escuchar y respetar las opiniones diferentes permite mantener un debate constructivo."
+        },
+        {
+            "id": "nilo-11",
+            "categoria": "Sabiduría egipcia",
+            "enunciado": "¿Qué valores destacan en las enseñanzas atribuidas a Ptahhotep?",
+            "opciones": [
+                {
+                    "id": "a",
+                    "texto": "La escucha y la prudencia al hablar."
+                },
+                {
+                    "id": "b",
+                    "texto": "La imposición de las opiniones propias."
+                },
+                {
+                    "id": "c",
+                    "texto": "La rapidez al responder."
+                },
+                {
+                    "id": "d",
+                    "texto": "La superioridad sobre los demás."
+                }
+            ],
+            "correcta": "a",
+            "explicacion": "Las máximas atribuidas a Ptahhotep destacan la importancia de escuchar y actuar con prudencia."
+        },
+        {
+            "id": "nilo-12",
+            "categoria": "Comunicación consciente",
+            "enunciado": "¿Cuál de estas acciones reúne los principios de una buena comunicación?",
+            "opciones": [
+                {
+                    "id": "a",
+                    "texto": "Hablar mucho y escuchar poco."
+                },
+                {
+                    "id": "b",
+                    "texto": "Responder sin reflexionar."
+                },
+                {
+                    "id": "c",
+                    "texto": "Evitar las preguntas y los desacuerdos."
+                },
+                {
+                    "id": "d",
+                    "texto": "Escuchar, comprender, preguntar y responder con respeto."
+                }
+            ],
+            "correcta": "d",
+            "explicacion": "La comunicación consciente combina la escucha activa, la comprensión, las preguntas y las respuestas respetuosas."
+        }
+    ]
+}

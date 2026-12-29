@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <link rel="stylesheet" href="juegos/mercader/mercader.css">
+    
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Egipto | Retorika Academy</title>
+
+    <!-- ESTILOS DEL CENTRO -->
+
+    <link rel="stylesheet"
+          href="comun/centro.css?v=4">
+
+    <!-- ESTILOS DE LAS ACTIVIDADES -->
+
+    <link rel="stylesheet"
+          href="comun/actividades.css?v=4">
+
+</head>
+
+<body>
+
+    <main id="eg-centro" class="eg-centro">
+
+        <!-- CABECERA PRINCIPAL -->
+
+        <header class="eg-cabecera">
+
+            <span>RETORIKA ACADEMY</span>
+
+            <h1>Antiguo Egipto</h1>
+
+            <p>Centro de entrenamiento</p>
+
+        </header>
+
+
+        <!-- MAPA Y TERRITORIOS -->
+
+        <section id="eg-mapa" class="eg-mapa">
+
+            <h2>El mapa de Egipto</h2>
+
+            <div id="eg-territorios"></div>
+
+        </section>
+
+    </main>
+
+
+    <!-- JAVASCRIPT PRINCIPAL -->
+
+    <script type="module"
+            src="comun/centro.js?v=4">
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,558 @@
+import { montar as montarMercader } from "../juegos/mercader/mercader.js";
+
+
+/* ========================================
+   CREACIÓN DE ELEMENTOS
+======================================== */
+
+function crear(tag, clase, texto) {
+
+    const nodo = document.createElement(tag);
+
+    if (clase) nodo.className = clase;
+
+    if (texto != null) nodo.textContent = texto;
+
+    return nodo;
+
+}
+
+
+/* ========================================
+   VÍDEOS FORMATIVOS
+======================================== */
+
+function mostrarVideos(contenedor, videos, textos) {
+
+    for (const video of videos) {
+
+        const ficha = crear(
+            "article",
+            "eg-actividad-ficha"
+        );
+
+        ficha.append(
+            crear("h3", "", video.titulo),
+            crear("p", "", video.descripcion)
+        );
+
+        if (video.archivo) {
+
+            const reproductor = crear("video");
+
+            reproductor.controls = true;
+            reproductor.preload = "metadata";
+            reproductor.src = video.archivo;
+
+            ficha.append(reproductor);
+
+        } else {
+
+            ficha.append(
+                crear(
+                    "p",
+                    "eg-actividad-pendiente",
+                    textos.videoPendiente
+                )
+            );
+
+        }
+
+        contenedor.append(ficha);
+
+    }
+
+}
+
+
+/* ========================================
+   BIBLIOTECA Y RECURSOS
+======================================== */
+
+function mostrarRecursos(
+    contenedor,
+    recursos,
+    textos
+) {
+
+    const biblioteca = crear(
+        "div",
+        "eg-biblioteca"
+    );
+
+    for (const recurso of recursos) {
+
+        const ficha = crear(
+            "article",
+            "eg-recurso"
+        );
+
+
+        /* CABECERA DEL RECURSO */
+
+        const cabecera = crear(
+            "div",
+            "eg-recurso-cabecera"
+        );
+
+        const icono = crear(
+            "img",
+            "eg-recurso-icono"
+        );
+
+        icono.src = "img/sitios/biblioteca.webp";
+        icono.alt = "";
+        icono.draggable = false;
+
+        const informacion = crear(
+            "div",
+            "eg-recurso-informacion"
+        );
+
+        informacion.append(
+            crear(
+                "span",
+                "eg-recurso-categoria",
+                recurso.categoria
+            ),
+            crear("h3", "", recurso.titulo)
+        );
+
+        cabecera.append(icono, informacion);
+
+
+        /* INFORMACIÓN DEL MATERIAL */
+
+        const metadatos = crear(
+            "div",
+            "eg-recurso-metadatos"
+        );
+
+        metadatos.append(
+            crear("span", "", recurso.tipo),
+            crear("span", "", recurso.duracion)
+        );
+
+        ficha.append(
+            cabecera,
+            metadatos,
+            crear("p", "", recurso.descripcion)
+        );
+
+
+        /* CONTENIDO DESPLEGABLE */
+
+        if (recurso.contenido?.length) {
+
+            const desplegable = crear(
+                "details",
+                "eg-recurso-desplegable"
+            );
+
+            const resumen = crear(
+                "summary",
+                "eg-recurso-leer",
+                textos.leerRecurso
+            );
+
+            const lectura = crear(
+                "div",
+                "eg-recurso-lectura"
+            );
+
+            for (const parrafo of recurso.contenido) {
+
+                lectura.append(
+                    crear("p", "", parrafo)
+                );
+
+            }
+
+            desplegable.append(resumen, lectura);
+
+            ficha.append(desplegable);
+
+        }
+
+
+        /* DOCUMENTOS PDF */
+
+        if (recurso.archivo) {
+
+            const acciones = crear(
+                "div",
+                "eg-recurso-acciones"
+            );
+
+            const abrir = crear(
+                "a",
+                "eg-recurso-boton",
+                textos.abrirDocumento
+            );
+
+            abrir.href = recurso.archivo;
+            abrir.target = "_blank";
+            abrir.rel = "noopener noreferrer";
+
+            const descargar = crear(
+                "a",
+                "eg-recurso-boton eg-recurso-secundario",
+                textos.descargarDocumento
+            );
+
+            descargar.href = recurso.archivo;
+            descargar.download = "";
+
+            acciones.append(abrir, descargar);
+
+            ficha.append(acciones);
+
+        }
+
+        biblioteca.append(ficha);
+
+    }
+
+    contenedor.append(biblioteca);
+
+}
+
+
+/* ========================================
+   CARGAR MINIJUEGO DEL MERCADER
+======================================== */
+
+async function mostrarMercader(
+    contenedor,
+    territorio,
+    control
+) {
+
+    const respuesta = await fetch(
+        "datos/juegos/mercader.json",
+        {
+            signal: control.signal,
+            cache: "no-store"
+        }
+    );
+
+    if (!respuesta.ok) {
+
+        throw new Error(
+            "No se pudo cargar mercader.json"
+        );
+
+    }
+
+    const datosJuego = await respuesta.json();
+
+    if (control.signal.aborted) {
+
+        return null;
+
+    }
+
+    const modo = "adulto";
+
+    const juego = montarMercader(
+        contenedor,
+        {
+
+            juego: datosJuego,
+
+            territorio: territorio.clave,
+
+            modo: modo,
+
+            rondas: datosJuego.rondas[modo],
+
+            img: "img/juegos/",
+
+            alAcabar(resultado) {
+
+                console.log(
+                    "Minijuego completado:",
+                    resultado
+                );
+
+            }
+
+        }
+    );
+
+    return juego;
+
+}
+
+
+/* ========================================
+   VENTANA PRINCIPAL DE ACTIVIDADES
+======================================== */
+
+export async function montarActividad(
+    contenedor,
+    { territorio, clave, sitio, boton, interfaz }
+) {
+
+    const dialogo = document.createElement("dialog");
+
+    dialogo.className = "eg-actividad";
+
+    dialogo.setAttribute(
+        "aria-labelledby",
+        "eg-actividad-titulo"
+    );
+
+    let juegoActivo = null;
+
+
+    /* CABECERA */
+
+    const cabecera = crear(
+        "header",
+        "eg-actividad-cabecera"
+    );
+
+    const icono = crear(
+        "img",
+        "eg-actividad-medallon"
+    );
+
+    icono.src = `img/sitios/${clave}.webp`;
+    icono.alt = "";
+
+    const titulos = crear("div");
+
+    const titulo = crear("h2", "", sitio.nombre);
+
+    titulo.id = "eg-actividad-titulo";
+
+    titulos.append(
+        crear(
+            "p",
+            "",
+            interfaz.tipos?.[clave]?.nombre
+        ),
+        titulo
+    );
+
+
+    /* BOTÓN CERRAR */
+
+    const cerrar = crear(
+        "button",
+        "eg-actividad-cerrar",
+        "×"
+    );
+
+    cerrar.type = "button";
+
+    cerrar.setAttribute(
+        "aria-label",
+        interfaz.textos?.cerrar || "Cerrar"
+    );
+
+    cabecera.append(icono, titulos, cerrar);
+
+
+    /* CUERPO DE LA ACTIVIDAD */
+
+    const cuerpo = crear(
+        "div",
+        "eg-actividad-cuerpo"
+    );
+
+    cuerpo.append(
+        crear("p", "", sitio.frase)
+    );
+
+    const contenido = crear("div");
+
+    contenido.setAttribute(
+        "aria-live",
+        "polite"
+    );
+
+    cuerpo.append(contenido);
+
+    dialogo.append(cabecera, cuerpo);
+
+
+    /* CONTROL DE APERTURA Y CIERRE */
+
+    const control = new AbortController();
+
+    cerrar.addEventListener("click", () => {
+
+        dialogo.close();
+
+    });
+
+    dialogo.addEventListener("close", () => {
+
+        control.abort();
+
+        if (juegoActivo) {
+
+            juegoActivo.cerrar();
+
+            juegoActivo = null;
+
+        }
+
+        dialogo.remove();
+
+        if (boton?.isConnected) {
+
+            boton.focus();
+
+        }
+
+    }, { once: true });
+
+    contenedor.append(dialogo);
+
+    dialogo.showModal();
+
+    cerrar.focus();
+
+
+    /* CARGAR CONTENIDO DESDE JSON */
+
+    try {
+
+        const respuesta = await fetch(
+            `datos/contenido/${territorio.clave}.json`,
+            {
+                signal: control.signal,
+                cache: "no-store"
+            }
+        );
+
+        if (!respuesta.ok) {
+
+            throw new Error(
+                "Contenido no disponible"
+            );
+
+        }
+
+        const datos = await respuesta.json();
+
+        if (!dialogo.open) return;
+
+        const actividad = datos.sitios?.[clave];
+
+        const textos = datos.textos || {};
+
+        if (!actividad) {
+
+            contenido.textContent =
+                interfaz.textos?.enDesarrollo || "";
+
+            return;
+
+        }
+
+
+        /* DESCRIPCIÓN */
+
+        if (actividad.descripcion) {
+
+            contenido.append(
+                crear("p", "", actividad.descripcion)
+            );
+
+        }
+
+
+        /* VÍDEOS FORMATIVOS */
+
+        if (actividad.videos?.length) {
+
+            mostrarVideos(
+                contenido,
+                actividad.videos,
+                textos
+            );
+
+        }
+
+
+        /* BIBLIOTECA */
+
+        if (actividad.recursos?.length) {
+
+            mostrarRecursos(
+                contenido,
+                actividad.recursos,
+                textos
+            );
+
+        }
+
+
+        /* MINIJUEGOS SIN MICRÓFONO */
+
+        if (actividad.juego === "mercader") {
+
+            const zonaJuego = crear(
+                "div",
+                "eg-zona-juego"
+            );
+
+            contenido.append(zonaJuego);
+
+            const modulo = await mostrarMercader(
+                zonaJuego,
+                territorio,
+                control
+            );
+
+            if (!dialogo.open || control.signal.aborted) {
+
+                modulo?.cerrar();
+
+                return;
+
+            }
+
+            juegoActivo = modulo;
+
+        }
+
+
+        /* ACTIVIDADES PENDIENTES */
+
+        if (actividad.aviso && !actividad.juego) {
+
+            contenido.append(
+                crear(
+                    "p",
+                    "eg-actividad-pendiente",
+                    actividad.aviso
+                )
+            );
+
+        }
+
+    } catch (error) {
+
+        if (
+            error.name !== "AbortError" &&
+            dialogo.open
+        ) {
+
+            console.error(
+                "Error al cargar la actividad:",
+                error
+            );
+
+            contenido.textContent =
+                interfaz.textos?.enDesarrollo || "";
+
+        }
+
+    }
+
+}

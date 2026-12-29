@@ -1,0 +1,523 @@
+/* ========================================
+   EL MERCADER DE LOS PAPIROS - 2D
+======================================== */
+
+.eg-mercader {
+
+    display: grid;
+    gap: 12px;
+
+    color: #12517c;
+    text-align: left;
+
+    container-type: inline-size;
+
+}
+
+
+/* CABECERA */
+
+.eg-mercader .eg-mercader-cabecera {
+
+    padding: 14px;
+
+    background: #12517c;
+    color: white;
+
+    border: 1px solid #c5a36a;
+    border-radius: 10px;
+
+}
+
+.eg-mercader .eg-mercader-cabecera h3 {
+
+    margin: 0 0 8px;
+
+    font-family: Georgia, serif;
+    font-size: 21px;
+
+    color: #e6c77e;
+
+}
+
+.eg-mercader .eg-mercader-marcador {
+
+    display: flex;
+    justify-content: space-between;
+
+    gap: 10px;
+
+    font-size: 14px;
+
+}
+
+
+/* BARRA DE PROGRESO */
+
+.eg-mercader .eg-mercader-progreso {
+
+    display: block;
+
+    width: 100%;
+    height: 7px;
+
+    margin-top: 8px;
+
+    border: none;
+    border-radius: 8px;
+
+    overflow: hidden;
+
+    appearance: none;
+
+}
+
+.eg-mercader .eg-mercader-progreso::-webkit-progress-bar {
+
+    background: #082f4c;
+
+}
+
+.eg-mercader .eg-mercader-progreso::-webkit-progress-value {
+
+    background: #e6c77e;
+
+}
+
+.eg-mercader .eg-mercader-progreso::-moz-progress-bar {
+
+    background: #e6c77e;
+
+}
+
+
+/* COMERCIANTE */
+
+.eg-mercader .eg-mercader-comerciante {
+
+    display: flex;
+    align-items: center;
+
+    gap: 16px;
+
+    padding: 12px;
+
+    background: #e8d5ae;
+
+    border: 1px solid #c5a36a;
+    border-radius: 10px;
+
+}
+
+.eg-mercader .eg-mercader-personaje {
+
+    display: grid;
+    place-items: center;
+
+    flex-shrink: 0;
+
+    width: 65px;
+    height: 65px;
+
+    background: #f5eedf;
+
+    border: 2px solid #c5a36a;
+    border-radius: 50%;
+
+    font-size: 38px;
+
+}
+
+
+/* BOCADILLO DEL COMERCIANTE */
+
+.eg-mercader .eg-mercader-encargo {
+
+    position: relative;
+
+    flex: 1;
+    min-width: 0;
+
+    padding: 12px;
+
+    background: #ffffff;
+
+    border: 1px solid #c5a36a;
+    border-radius: 10px;
+
+}
+
+.eg-mercader .eg-mercader-encargo::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 24px;
+    left: -7px;
+
+    width: 12px;
+    height: 12px;
+
+    background: white;
+
+    border-left: 1px solid #c5a36a;
+    border-bottom: 1px solid #c5a36a;
+
+    transform: rotate(45deg);
+
+}
+
+.eg-mercader .eg-mercader-etiqueta {
+
+    display: block;
+
+    margin-bottom: 5px;
+
+    color: #795b2b;
+
+    font-size: 12px;
+    font-weight: bold;
+
+    text-transform: uppercase;
+
+}
+
+.eg-mercader .eg-mercader-encargo p {
+
+    margin: 0;
+
+    font-size: 16px;
+    line-height: 1.5;
+
+}
+
+.eg-mercader .eg-mercader-instrucciones {
+
+    margin: 0;
+
+    font-size: 16px;
+    font-weight: 600;
+
+}
+
+
+/* TABLERO */
+
+.eg-mercader .eg-mercader-tablero {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 8px;
+
+}
+
+
+/* TARJETAS DE MERCANCÍAS */
+
+.eg-mercader .eg-mercader-papiro {
+
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 6px;
+
+    min-width: 0;
+    min-height: 80px;
+
+    padding: 8px;
+
+    border: 2px solid #c5a36a;
+    border-radius: 8px;
+
+    background: #f5eedf;
+    color: #12517c;
+
+    cursor: pointer;
+
+    transition:
+        background 0.15s ease,
+        transform 0.15s ease;
+
+}
+
+.eg-mercader .eg-mercader-papiro:not(:disabled):hover {
+
+    background: #e8d5ae;
+
+    transform: translateY(-2px);
+
+}
+
+.eg-mercader .eg-mercader-icono {
+
+    font-size: 32px;
+    line-height: 1;
+
+}
+
+.eg-mercader .eg-mercader-papiro strong {
+
+    font-size: 15px;
+
+}
+
+
+/* MERCANCÍA SELECCIONADA */
+
+.eg-mercader .eg-mercader-papiro.eg-seleccionado {
+
+    background: #12517c;
+
+    border-color: #e6c77e;
+
+    color: white;
+
+}
+
+.eg-mercader .eg-mercader-papiro.eg-seleccionado:hover {
+
+    background: #12517c;
+
+}
+
+.eg-mercader .eg-seleccionado::after {
+
+    content: "✓";
+
+    position: absolute;
+
+    top: 5px;
+    right: 8px;
+
+    color: #e6c77e;
+
+    font-weight: bold;
+
+}
+
+.eg-mercader .eg-mercader-papiro:disabled {
+
+    cursor: default;
+    opacity: 1;
+
+}
+
+
+/* BOTONES */
+
+.eg-mercader .eg-mercader-boton {
+
+    box-sizing: border-box;
+
+    width: 100%;
+    min-height: 44px;
+
+    padding: 10px 14px;
+
+    border: 1px solid #c5a36a;
+    border-radius: 8px;
+
+    background: #12517c;
+    color: white;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+}
+
+.eg-mercader .eg-mercader-boton:not(:disabled):hover {
+
+    background: #082f4c;
+
+}
+
+.eg-mercader .eg-mercader-boton:disabled {
+
+    opacity: 0.45;
+
+    cursor: not-allowed;
+
+}
+
+.eg-mercader .eg-mercader-boton[hidden] {
+
+    display: none;
+
+}
+
+.eg-mercader button:focus-visible {
+
+    outline: 3px solid #3269d3;
+    outline-offset: 3px;
+
+}
+
+
+/* MENSAJES */
+
+.eg-mercader .eg-mercader-mensaje {
+
+    font-size: 15px;
+    font-weight: 600;
+
+    line-height: 1.4;
+
+}
+
+.eg-mercader .eg-mercader-mensaje:empty {
+
+    display: none;
+
+}
+
+.eg-mercader .eg-mercader-mensaje.eg-acierto {
+
+    padding: 8px 12px;
+
+    background: #e4efdf;
+    color: #356b35;
+
+    border-radius: 8px;
+
+}
+
+.eg-mercader .eg-mercader-mensaje.eg-error {
+
+    padding: 8px 12px;
+
+    background: #f8e5dc;
+    color: #a34a24;
+
+    border-radius: 8px;
+
+}
+
+
+/* RESULTADO FINAL */
+
+.eg-mercader .eg-mercader-resultado {
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 24px 16px;
+
+    background: #f5eedf;
+
+    border: 2px solid #c5a36a;
+    border-radius: 12px;
+
+    text-align: center;
+
+}
+
+.eg-mercader .eg-mercader-resultado h3,
+.eg-mercader .eg-mercader-resultado p {
+
+    margin: 0;
+
+}
+
+.eg-mercader .eg-mercader-trofeo {
+
+    font-size: 52px;
+
+}
+
+.eg-mercader .eg-mercader-puntuacion {
+
+    color: #12517c;
+
+    font-family: Georgia, serif;
+    font-size: 44px;
+
+}
+
+.eg-mercader .eg-mercader-nota {
+
+    padding: 8px 18px;
+
+    background: #12517c;
+    color: #e6c77e;
+
+    border-radius: 20px;
+
+    font-weight: bold;
+
+}
+
+
+/* PANTALLAS PEQUEÑAS */
+
+@container (max-width: 450px) {
+
+    .eg-mercader .eg-mercader-tablero {
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+    }
+
+    .eg-mercader .eg-mercader-personaje {
+
+        width: 48px;
+        height: 48px;
+
+        font-size: 28px;
+
+    }
+
+    .eg-mercader .eg-mercader-comerciante {
+
+        gap: 12px;
+        padding: 8px;
+
+    }
+
+    .eg-mercader .eg-mercader-encargo p {
+
+        font-size: 15px;
+
+    }
+
+    .eg-mercader .eg-mercader-cabecera h3 {
+
+        font-size: 18px;
+
+    }
+
+}
+
+
+/* ACCESIBILIDAD */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .eg-mercader .eg-mercader-papiro {
+
+        transition: none;
+
+    }
+
+    .eg-mercader .eg-mercader-papiro:not(:disabled):hover {
+
+        transform: none;
+
+    }
+
+}

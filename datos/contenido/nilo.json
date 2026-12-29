@@ -1,0 +1,166 @@
+{
+    "textos": {
+        "videoPendiente": "Vídeo pendiente de incorporar.",
+        "abrirVideo": "Ver vídeo",
+        "abrirYouTube": "Ver en YouTube",
+        "progresoVideos": "Progreso de vídeos",
+        "videosCompletados": "vídeos abiertos",
+        "videoCompletado": "✓ Vídeo abierto",
+        "estatuaCompletada": "✓ Todos los vídeos completados",
+        "completarVideos": "Abre todos los vídeos para completar esta actividad.",
+        "errorVideo": "Si el vídeo no se reproduce, puedes abrirlo directamente en YouTube.",
+        "leerRecurso": "Leer contenido",
+        "abrirDocumento": "Abrir documento",
+        "descargarDocumento": "Descargar PDF",
+        "recursoPendiente": "Documento pendiente de incorporar.",
+        "progresoLectura": "Progreso de lectura",
+        "lecturasCompletadas": "lecturas completadas",
+        "marcarLeido": "Marcar como leído",
+        "lecturaCompletada": "✓ Lectura completada",
+        "bibliotecaCompletada": "✓ Biblioteca completada",
+        "completarBiblioteca": "Completa todas las lecturas para conseguir el check.",
+        "marcarCompletado": "✓ Marcar como completado",
+        "actividadCompletada": "✓ Actividad completada",
+        "progresoGuardado": "Tu progreso se ha guardado correctamente.",
+        "finalizarLectura": "Cuando hayas terminado de leer, marca la actividad como completada.",
+        "errorProgreso": "No se ha podido guardar el progreso."
+    },
+    "sitios": {
+        "estatua": {
+            "descripcion": "Descubre los fundamentos de la comunicación consciente y la escucha activa a través de estos tres vídeos formativos.",
+            "videos": [
+                {
+                    "id": "fundamentos-escucha-activa",
+                    "titulo": "Los fundamentos de la escucha activa",
+                    "descripcion": "Aprende a escuchar de forma consciente, prestar atención a tu interlocutor y mejorar tus habilidades comunicativas.",
+                    "tipo": "youtube",
+                    "youtubeId": "VcIW9uUDx0c",
+                    "url": "https://www.youtube.com/watch?v=VcIW9uUDx0c",
+                    "archivo": null
+                },
+                {
+                    "id": "comunicacion-lenguaje-no-verbal",
+                    "titulo": "Comunicación y lenguaje no verbal",
+                    "descripcion": "Descubre la importancia de los gestos, las expresiones faciales y la postura corporal durante la comunicación.",
+                    "tipo": "youtube",
+                    "youtubeId": "IX12PNlpdsA",
+                    "url": "https://www.youtube.com/watch?v=IX12PNlpdsA",
+                    "archivo": null
+                },
+                {
+                    "id": "escuchar-comprender-responder",
+                    "titulo": "Escuchar, comprender y responder correctamente",
+                    "descripcion": "Conoce cómo aplicar la escucha activa para comprender mejor a los demás y conseguir una comunicación efectiva.",
+                    "tipo": "youtube",
+                    "youtubeId": "iDGcvLDKdrA",
+                    "url": "https://www.youtube.com/watch?v=iDGcvLDKdrA",
+                    "archivo": null
+                }
+            ]
+        },
+        "biblioteca": {
+            "descripcion": "Explora los conocimientos que guarda la Casa de la Sabiduría y aprende a comunicarte de forma consciente.",
+            "recursos": [
+                {
+                    "id": "escucha-activa",
+                    "titulo": "Los fundamentos de la escucha activa",
+                    "categoria": "Comunicación",
+                    "tipo": "Guía de lectura",
+                    "duracion": "3 min de lectura",
+                    "descripcion": "Descubre la diferencia entre oír y escuchar.",
+                    "contenido": [
+                        "Escuchar activamente significa prestar atención a lo que otra persona nos comunica, intentando comprender tanto sus palabras como su intención.",
+                        "Para practicar la escucha activa, evita interrumpir, presta atención al interlocutor y formula preguntas cuando necesites aclarar alguna idea.",
+                        "Antes de responder, intenta resumir mentalmente lo que has escuchado. Esto te ayudará a comprender mejor el mensaje."
+                    ],
+                    "archivo": null
+                },
+                {
+                    "id": "lenguaje-no-verbal",
+                    "titulo": "El lenguaje no verbal",
+                    "categoria": "Expresión corporal",
+                    "tipo": "Material formativo",
+                    "duracion": "3 min de lectura",
+                    "descripcion": "Aprende a reconocer la importancia de los gestos, la postura y la expresión facial.",
+                    "contenido": [
+                        "La comunicación no depende únicamente de las palabras. Nuestra postura, nuestros gestos y nuestras expresiones también transmiten información.",
+                        "Una postura relajada y una expresión atenta pueden facilitar la comunicación.",
+                        "Recuerda que un mismo gesto puede tener diferentes significados dependiendo de la persona, la cultura y el contexto."
+                    ],
+                    "archivo": null
+                },
+                {
+                    "id": "formular-preguntas",
+                    "titulo": "El arte de formular preguntas",
+                    "categoria": "Escucha activa",
+                    "tipo": "Guía práctica",
+                    "duracion": "2 min de lectura",
+                    "descripcion": "Utiliza las preguntas para comprender mejor a los demás.",
+                    "contenido": [
+                        "Las preguntas abiertas permiten que nuestro interlocutor explique sus ideas con mayor libertad.",
+                        "En lugar de preguntar únicamente si algo ha salido bien, podemos preguntar cómo ha sido la experiencia.",
+                        "Formula preguntas con respeto, evita anticipar las respuestas y deja tiempo suficiente para que la otra persona pueda expresarse."
+                    ],
+                    "archivo": null
+                }
+            ]
+        },
+        "arena": {
+            "descripcion": "Ponte en la piel de un escriba egipcio y demuestra tu capacidad para comprender los encargos de los comerciantes.",
+            "juego": "mercader"
+        },
+        "anfiteatro": {
+            "descripcion": "Navega por el Nilo y aprende a controlar la intensidad de tu voz.",
+            "juego": "voz-nilo"
+        },
+        "oraculo": {
+            "descripcion": "Descubre consejos para comunicarte mejor y curiosidades del Antiguo Egipto.",
+            "consejos": [
+                {
+                    "icono": "👂",
+                    "categoria": "Consejo",
+                    "titulo": "Escucha antes de responder",
+                    "texto": "Deja que la otra persona termine de hablar antes de preparar tu respuesta."
+                },
+                {
+                    "icono": "💬",
+                    "categoria": "Consejo",
+                    "titulo": "Haz preguntas abiertas",
+                    "texto": "Pregunta cómo o por qué para comprender mejor lo que te cuentan."
+                },
+                {
+                    "icono": "📜",
+                    "categoria": "Curiosidad histórica",
+                    "titulo": "Las enseñanzas de Ptahhotep",
+                    "texto": "Las máximas atribuidas a Ptahhotep forman parte de la literatura sapiencial egipcia y destacan la escucha y la prudencia al hablar."
+                },
+                {
+                    "icono": "🧠",
+                    "categoria": "Consejo",
+                    "titulo": "Piensa antes de hablar",
+                    "texto": "Ordena tus ideas y elige palabras claras antes de responder."
+                },
+                {
+                    "icono": "✍️",
+                    "categoria": "Curiosidad histórica",
+                    "titulo": "Los escribas egipcios",
+                    "texto": "Los escribas desempeñaban un papel importante en la administración y la transmisión de conocimientos por escrito."
+                },
+                {
+                    "icono": "🤝",
+                    "categoria": "Consejo",
+                    "titulo": "Comprueba que has entendido",
+                    "texto": "Resume con tus propias palabras lo que has escuchado y pregunta si lo has entendido bien."
+                }
+            ]
+        },
+        "puerta": {
+            "descripcion": "Entra en el Consejo de los Visires y enfréntate a FIERA en tres careos de dificultad progresiva. Demuestra tu capacidad para escuchar, argumentar y defender tus ideas.",
+            "juego": "careo"
+        },
+        "templo": {
+            "descripcion": "Ha llegado el momento de demostrar todo lo que has aprendido en el Templo de la Palabra. Supera el examen de Ptahhotep y los tres careos del Consejo de los Visires para conseguir el Papiro de la Sabiduría y desbloquear el siguiente territorio.",
+            "examen": true
+        }
+    }
+}

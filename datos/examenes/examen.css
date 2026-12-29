@@ -1,0 +1,1689 @@
+/* ========================================
+   EL SELLO DE PTAHHOTEP
+   ESTILOS DEL EXAMEN
+======================================== */
+
+.eg-centro .eg-examen {
+
+    --eg-examen-azul: #12517c;
+    --eg-examen-azul-oscuro: #082f4c;
+    --eg-examen-azul-claro: #3269d3;
+    --eg-examen-dorado: #c5a36a;
+    --eg-examen-marfil: #fffaf0;
+    --eg-examen-arena: #f5eedf;
+    --eg-examen-verde: #278344;
+    --eg-examen-rojo: #b83e3e;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 18px;
+
+    width: 100%;
+
+    color: var(--eg-examen-azul);
+
+    font-family: inherit;
+    font-size: 16px;
+
+    text-align: left;
+
+    container-type: inline-size;
+
+}
+
+.eg-examen,
+.eg-examen * {
+
+    box-sizing: border-box;
+
+}
+
+
+/* ========================================
+   CABECERA DEL EXAMEN
+======================================== */
+
+.eg-examen .eg-examen-cabecera {
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    padding: 22px 18px;
+
+    background: linear-gradient(
+        145deg,
+        #12517c,
+        #082f4c
+    );
+
+    border: 2px solid #c5a36a;
+    border-radius: 16px;
+
+    color: #ffffff;
+
+    text-align: center;
+
+    box-shadow: 0 5px 15px #082f4c20;
+
+}
+
+
+/* ========================================
+   MEDALLÓN DEL TEMPLO
+======================================== */
+
+.eg-examen .eg-examen-medallon {
+
+    display: block;
+
+    width: 90px;
+    height: 90px;
+
+    object-fit: contain;
+
+    filter: drop-shadow(0 4px 8px #0005);
+
+}
+
+
+/* ========================================
+   SUBTÍTULO
+======================================== */
+
+.eg-examen .eg-examen-subtitulo {
+
+    color: #e6c77e;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    text-transform: uppercase;
+
+}
+
+
+/* ========================================
+   TÍTULO PRINCIPAL
+======================================== */
+
+.eg-examen .eg-examen-titulo {
+
+    margin: 0;
+
+    color: #ffffff;
+
+    font-family: Georgia, serif;
+
+    font-size: clamp(24px, 4vw, 32px);
+
+    line-height: 1.2;
+
+    text-align: center;
+
+}
+
+
+/* ========================================
+   DESCRIPCIÓN
+======================================== */
+
+.eg-examen .eg-examen-descripcion {
+
+    margin: 0;
+
+    padding: 4px 8px;
+
+    font-size: 16px;
+
+    line-height: 1.6;
+
+    text-align: center;
+
+}
+
+
+/* ========================================
+   INFORMACIÓN DEL EXAMEN
+======================================== */
+
+.eg-examen .eg-examen-informacion {
+
+    display: grid;
+
+    grid-template-columns: repeat(
+        4,
+        minmax(0, 1fr)
+    );
+
+    gap: 10px;
+
+}
+
+
+/* ========================================
+   TARJETAS DE INFORMACIÓN
+======================================== */
+
+.eg-examen .eg-examen-regla {
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 6px;
+
+    min-height: 125px;
+
+    padding: 14px 8px;
+
+    background: #f5eedf;
+
+    border: 1px solid #c5a36a;
+    border-radius: 12px;
+
+    text-align: center;
+
+}
+
+.eg-examen .eg-examen-regla-icono {
+
+    font-size: 27px;
+
+    line-height: 1;
+
+}
+
+.eg-examen .eg-examen-regla strong {
+
+    color: #12517c;
+
+    font-family: Georgia, serif;
+    font-size: 23px;
+
+    line-height: 1.2;
+
+}
+
+.eg-examen .eg-examen-regla > span:last-child {
+
+    color: #795b2b;
+
+    font-size: 12px;
+
+    line-height: 1.4;
+
+}
+
+
+/* ========================================
+   INTENTOS DISPONIBLES
+======================================== */
+
+.eg-examen .eg-examen-intentos {
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 6px;
+
+    padding: 14px;
+
+    background: #f0e5cf;
+
+    border: 1px solid #c5a36a;
+    border-radius: 10px;
+
+    text-align: center;
+
+}
+
+.eg-examen .eg-examen-intentos-contador {
+
+    color: #12517c;
+
+    font-size: 16px;
+
+}
+
+.eg-examen .eg-examen-aviso {
+
+    margin: 0;
+
+    color: #a13a2b;
+
+    font-size: 14px;
+
+    line-height: 1.5;
+
+}
+
+.eg-examen .eg-examen-aviso:empty {
+
+    display: none;
+
+}
+
+
+/* ========================================
+   MEJOR RESULTADO ANTERIOR
+======================================== */
+
+.eg-examen .eg-examen-mejor {
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 6px;
+
+    padding: 16px;
+
+    background: #fffaf0;
+
+    border: 1px solid #c5a36a;
+    border-radius: 12px;
+
+    text-align: center;
+
+}
+
+.eg-examen .eg-examen-mejor strong {
+
+    color: #795b2b;
+
+    font-size: 14px;
+
+}
+
+.eg-examen .eg-examen-mejor p {
+
+    margin: 0;
+
+    color: #12517c;
+
+    font-size: 22px;
+    font-weight: 700;
+
+}
+
+.eg-examen .eg-examen-mejor-nivel {
+
+    padding: 5px 12px;
+
+    background: #e4f2e5;
+
+    border: 1px solid #278344;
+    border-radius: 20px;
+
+    color: #216b38;
+
+    font-size: 13px;
+    font-weight: 600;
+
+}
+
+
+/* ========================================
+   BOTONES GENERALES
+======================================== */
+
+.eg-examen .eg-examen-boton {
+
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    min-height: 46px;
+
+    padding: 12px 18px;
+
+    border: 1px solid #c5a36a;
+    border-radius: 9px;
+
+    font-family: inherit;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    line-height: 1.4;
+
+    text-align: center;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+
+}
+
+
+/* ========================================
+   BOTÓN PRINCIPAL
+======================================== */
+
+.eg-examen .eg-examen-primario {
+
+    background: linear-gradient(
+        135deg,
+        #12517c,
+        #174e82
+    );
+
+    color: #ffffff;
+
+}
+
+.eg-examen .eg-examen-primario:hover:not(:disabled) {
+
+    background: #3269d3;
+
+    box-shadow: 0 4px 10px #12517c25;
+
+    transform: translateY(-1px);
+
+}
+
+
+/* ========================================
+   BOTÓN SECUNDARIO
+======================================== */
+
+.eg-examen .eg-examen-secundario {
+
+    background: #fffaf0;
+
+    color: #12517c;
+
+}
+
+.eg-examen .eg-examen-secundario:hover:not(:disabled) {
+
+    background: #e8dcc1;
+
+}
+
+
+/* ========================================
+   BOTONES DESACTIVADOS
+======================================== */
+
+.eg-examen .eg-examen-boton:disabled {
+
+    background: #e3e0d9;
+
+    border-color: #c7c3bb;
+
+    color: #676767;
+
+    cursor: not-allowed;
+
+    box-shadow: none;
+
+    transform: none;
+
+}
+
+
+/* ========================================
+   CABECERA DE PROGRESO
+======================================== */
+
+.eg-examen .eg-examen-progreso-cabecera {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    flex-wrap: wrap;
+
+    gap: 8px;
+
+}
+
+.eg-examen .eg-examen-progreso-cabecera strong {
+
+    color: #12517c;
+
+    font-size: 18px;
+
+}
+
+.eg-examen .eg-examen-progreso-cabecera span {
+
+    color: #795b2b;
+
+    font-size: 13px;
+
+}
+
+
+/* ========================================
+   BARRA DE PROGRESO
+======================================== */
+
+.eg-examen .eg-examen-barra {
+
+    display: block;
+
+    width: 100%;
+    height: 12px;
+
+    margin-top: -8px;
+
+    appearance: none;
+    -webkit-appearance: none;
+
+    overflow: hidden;
+
+    background: #e8d5ae;
+
+    border: 0;
+    border-radius: 20px;
+
+}
+
+.eg-examen-barra::-webkit-progress-bar {
+
+    background: #e8d5ae;
+
+    border-radius: 20px;
+
+}
+
+.eg-examen-barra::-webkit-progress-value {
+
+    background: linear-gradient(
+        90deg,
+        #12517c,
+        #3269d3
+    );
+
+    border-radius: 20px;
+
+    transition: width 0.3s ease;
+
+}
+
+.eg-examen-barra::-moz-progress-bar {
+
+    background: linear-gradient(
+        90deg,
+        #12517c,
+        #3269d3
+    );
+
+    border-radius: 20px;
+
+}
+
+
+/* ========================================
+   NAVEGACIÓN NUMÉRICA
+======================================== */
+
+.eg-examen .eg-examen-navegacion {
+
+    display: grid;
+
+    grid-template-columns: repeat(
+        12,
+        minmax(0, 1fr)
+    );
+
+    gap: 6px;
+
+}
+
+
+/* ========================================
+   NÚMERO DE PREGUNTA
+======================================== */
+
+.eg-examen .eg-examen-numero {
+
+    display: grid;
+
+    place-items: center;
+
+    min-width: 44px;
+    min-height: 44px;
+
+    padding: 4px;
+
+    background: #f5eedf;
+
+    border: 1px solid #c5a36a;
+    border-radius: 8px;
+
+    color: #12517c;
+
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease;
+
+}
+
+.eg-examen .eg-examen-numero:hover {
+
+    background: #e8d5ae;
+
+}
+
+
+/* ========================================
+   PREGUNTA RESPONDIDA
+======================================== */
+
+.eg-examen .eg-examen-respondida {
+
+    background: #e4f2e5;
+
+    border-color: #278344;
+
+    color: #216b38;
+
+}
+
+.eg-examen .eg-examen-respondida:hover {
+
+    background: #d3ead5;
+
+}
+
+
+/* ========================================
+   PREGUNTA ACTUAL
+======================================== */
+
+.eg-examen .eg-examen-actual,
+.eg-examen .eg-examen-actual:hover {
+
+    background: #12517c;
+
+    border-color: #12517c;
+
+    color: #ffffff;
+
+    box-shadow: inset 0 0 0 2px #e6c77e;
+
+}
+
+
+/* ========================================
+   FICHA DE LA PREGUNTA
+======================================== */
+
+.eg-examen .eg-examen-pregunta {
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 14px;
+
+    min-width: 0;
+
+    margin: 0;
+
+    padding: 18px;
+
+    background: #fffaf0;
+
+    border: 1px solid #c5a36a;
+    border-radius: 14px;
+
+}
+
+
+/* ========================================
+   ENUNCIADO
+======================================== */
+
+.eg-examen .eg-examen-enunciado {
+
+    max-width: 100%;
+
+    padding: 0 8px;
+
+    color: #12517c;
+
+    font-family: Georgia, serif;
+    font-size: 22px;
+    font-weight: 700;
+
+    line-height: 1.4;
+
+    overflow-wrap: anywhere;
+
+}
+
+
+/* ========================================
+   CATEGORÍA
+======================================== */
+
+.eg-examen .eg-examen-categoria {
+
+    align-self: flex-start;
+
+    padding: 5px 10px;
+
+    background: #f0e5cf;
+
+    border-radius: 20px;
+
+    color: #795b2b;
+
+    font-size: 12px;
+    font-weight: 600;
+
+}
+
+
+/* ========================================
+   LISTA DE RESPUESTAS
+======================================== */
+
+.eg-examen .eg-examen-opciones {
+
+    display: grid;
+
+    gap: 10px;
+
+}
+
+
+/* ========================================
+   OPCIÓN DE RESPUESTA
+======================================== */
+
+.eg-examen .eg-examen-opcion {
+
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    min-height: 58px;
+
+    padding: 12px 14px;
+
+    background: #f5eedf;
+
+    border: 2px solid #dfcfad;
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+
+}
+
+.eg-examen .eg-examen-opcion:hover {
+
+    background: #f0e5cf;
+
+    border-color: #c5a36a;
+
+}
+
+
+/* ========================================
+   RADIO ACCESIBLE
+======================================== */
+
+.eg-examen .eg-examen-opcion input {
+
+    position: absolute;
+
+    width: 1px;
+    height: 1px;
+
+    padding: 0;
+    margin: -1px;
+
+    overflow: hidden;
+
+    clip-path: inset(50%);
+
+    white-space: nowrap;
+
+    border: 0;
+
+}
+
+
+/* ========================================
+   LETRA DE LA RESPUESTA
+======================================== */
+
+.eg-examen .eg-examen-letra {
+
+    display: grid;
+
+    place-items: center;
+
+    flex-shrink: 0;
+
+    width: 34px;
+    height: 34px;
+
+    background: #fffaf0;
+
+    border: 1px solid #c5a36a;
+    border-radius: 8px;
+
+    color: #12517c;
+
+    font-size: 15px;
+    font-weight: 700;
+
+}
+
+
+/* ========================================
+   TEXTO DE LA RESPUESTA
+======================================== */
+
+.eg-examen .eg-examen-opcion-texto {
+
+    flex: 1;
+
+    min-width: 0;
+
+    color: #12517c;
+
+    font-size: 15px;
+
+    line-height: 1.5;
+
+    overflow-wrap: anywhere;
+
+}
+
+
+/* ========================================
+   RESPUESTA SELECCIONADA
+======================================== */
+
+.eg-examen .eg-examen-seleccionada,
+.eg-examen .eg-examen-seleccionada:hover {
+
+    background: #e8f0fa;
+
+    border-color: #3269d3;
+
+    box-shadow: 0 2px 8px #3269d318;
+
+}
+
+.eg-examen .eg-examen-seleccionada .eg-examen-letra {
+
+    background: #12517c;
+
+    border-color: #12517c;
+
+    color: #ffffff;
+
+}
+
+.eg-examen .eg-examen-seleccionada::after {
+
+    content: "✓";
+
+    flex-shrink: 0;
+
+    color: #12517c;
+
+    font-size: 18px;
+    font-weight: 700;
+
+}
+
+
+/* ========================================
+   BOTONES ANTERIOR Y SIGUIENTE
+======================================== */
+
+.eg-examen .eg-examen-acciones {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 12px;
+
+}
+
+.eg-examen .eg-examen-acciones > button {
+
+    flex: 1;
+
+}
+
+
+/* ========================================
+   PANTALLA DE RESULTADOS
+======================================== */
+
+.eg-examen .eg-examen-resultado {
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    padding: 28px 20px;
+
+    border: 2px solid #c5a36a;
+    border-radius: 16px;
+
+    text-align: center;
+
+    animation: eg-examen-aparecer 0.35s ease-out;
+
+}
+
+
+/* ========================================
+   EXAMEN APROBADO
+======================================== */
+
+.eg-examen .eg-examen-aprobado {
+
+    background: linear-gradient(
+        145deg,
+        #fffaf0,
+        #e7f2e3
+    );
+
+    border-color: #278344;
+
+}
+
+
+/* ========================================
+   EXAMEN SUSPENDIDO
+======================================== */
+
+.eg-examen .eg-examen-suspendido {
+
+    background: linear-gradient(
+        145deg,
+        #fffaf0,
+        #f4e3d8
+    );
+
+    border-color: #c5a36a;
+
+}
+
+
+/* ========================================
+   ICONO DEL RESULTADO
+======================================== */
+
+.eg-examen .eg-examen-resultado-icono {
+
+    font-size: 62px;
+
+    line-height: 1.2;
+
+}
+
+
+/* ========================================
+   TÍTULO DEL RESULTADO
+======================================== */
+
+.eg-examen .eg-examen-resultado h2 {
+
+    margin: 0;
+
+    color: #12517c;
+
+    font-family: Georgia, serif;
+    font-size: 26px;
+
+    line-height: 1.3;
+
+    text-align: center;
+
+}
+
+.eg-examen .eg-examen-aprobado h2 {
+
+    color: #216b38;
+
+}
+
+
+/* ========================================
+   NOTA FINAL
+======================================== */
+
+.eg-examen .eg-examen-nota {
+
+    display: block;
+
+    color: #12517c;
+
+    font-family: Georgia, serif;
+
+    font-size: clamp(48px, 8vw, 68px);
+
+    line-height: 1.1;
+
+}
+
+.eg-examen .eg-examen-aprobado .eg-examen-nota {
+
+    color: #278344;
+
+}
+
+.eg-examen .eg-examen-resultado p {
+
+    max-width: 460px;
+
+    margin: 0;
+
+    font-size: 15px;
+
+    line-height: 1.6;
+
+}
+
+
+/* ========================================
+   MEDALLAS
+======================================== */
+
+.eg-examen .eg-examen-medalla {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+
+    min-width: 150px;
+
+    margin-top: 6px;
+
+    padding: 10px 24px;
+
+    border: 2px solid;
+    border-radius: 30px;
+
+    box-shadow: 0 3px 10px #00000012;
+
+}
+
+.eg-examen .eg-examen-medalla span {
+
+    font-size: 28px;
+
+}
+
+.eg-examen .eg-examen-medalla strong {
+
+    font-family: Georgia, serif;
+    font-size: 20px;
+
+}
+
+
+/* ========================================
+   MEDALLA DE BRONCE
+======================================== */
+
+.eg-examen .eg-examen-bronce {
+
+    background: linear-gradient(
+        135deg,
+        #f1d4b8,
+        #d9a276
+    );
+
+    border-color: #a66a3c;
+
+    color: #75421f;
+
+}
+
+
+/* ========================================
+   MEDALLA DE PLATA
+======================================== */
+
+.eg-examen .eg-examen-plata {
+
+    background: linear-gradient(
+        135deg,
+        #f4f6f8,
+        #c6cdd5
+    );
+
+    border-color: #929eaa;
+
+    color: #465563;
+
+}
+
+
+/* ========================================
+   MEDALLA DE ORO
+======================================== */
+
+.eg-examen .eg-examen-oro {
+
+    background: linear-gradient(
+        135deg,
+        #fff0a8,
+        #e6bd4b
+    );
+
+    border-color: #b58b25;
+
+    color: #765515;
+
+}
+
+
+/* ========================================
+   ESTADÍSTICAS
+======================================== */
+
+.eg-examen .eg-examen-estadisticas {
+
+    display: grid;
+
+    grid-template-columns: repeat(
+        3,
+        minmax(0, 1fr)
+    );
+
+    gap: 10px;
+
+}
+
+.eg-examen .eg-examen-dato {
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 6px;
+
+    min-height: 90px;
+
+    padding: 12px 8px;
+
+    background: #f5eedf;
+
+    border: 1px solid #c5a36a;
+    border-radius: 10px;
+
+    text-align: center;
+
+}
+
+.eg-examen .eg-examen-dato strong {
+
+    color: #12517c;
+
+    font-size: 28px;
+
+    line-height: 1.2;
+
+}
+
+.eg-examen .eg-examen-dato span {
+
+    color: #795b2b;
+
+    font-size: 12px;
+
+    line-height: 1.4;
+
+}
+
+
+/* ========================================
+   RESPUESTAS CORRECTAS
+======================================== */
+
+.eg-examen .eg-examen-dato-correcto {
+
+    background: #eaf5e9;
+
+    border-color: #278344;
+
+}
+
+.eg-examen .eg-examen-dato-correcto strong {
+
+    color: #278344;
+
+}
+
+
+/* ========================================
+   RESPUESTAS INCORRECTAS
+======================================== */
+
+.eg-examen .eg-examen-dato-incorrecto {
+
+    background: #faeae7;
+
+    border-color: #d99a91;
+
+}
+
+.eg-examen .eg-examen-dato-incorrecto strong {
+
+    color: #b83e3e;
+
+}
+
+
+/* ========================================
+   INTENTOS RESTANTES
+======================================== */
+
+.eg-examen .eg-examen-intentos-restantes {
+
+    margin: 0;
+
+    color: #795b2b;
+
+    font-size: 14px;
+
+    text-align: center;
+
+}
+
+
+/* ========================================
+   ACCIONES DEL RESULTADO
+======================================== */
+
+.eg-examen .eg-examen-acciones-resultado {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+}
+
+.eg-examen .eg-examen-acciones-resultado button {
+
+    flex: 1 1 180px;
+
+}
+
+
+/* ========================================
+   REVISIÓN DE RESPUESTAS
+======================================== */
+
+.eg-examen .eg-examen-revision-titulo {
+
+    margin: 0;
+
+    color: #12517c;
+
+    font-family: Georgia, serif;
+    font-size: 25px;
+
+    text-align: center;
+
+}
+
+.eg-examen .eg-examen-revision {
+
+    display: grid;
+
+    gap: 14px;
+
+}
+
+
+/* ========================================
+   FICHA DE REVISIÓN
+======================================== */
+
+.eg-examen .eg-examen-revision-ficha {
+
+    padding: 16px;
+
+    background: #f5eedf;
+
+    border: 1px solid #c5a36a;
+    border-left: 5px solid #c5a36a;
+    border-radius: 10px;
+
+}
+
+.eg-examen .eg-examen-revision-ficha h3 {
+
+    margin: 0 0 12px;
+
+    color: #12517c;
+
+    font-size: 17px;
+
+    line-height: 1.5;
+
+    text-align: left;
+
+}
+
+.eg-examen .eg-examen-revision-ficha p {
+
+    margin: 8px 0;
+
+    font-size: 14px;
+
+    line-height: 1.5;
+
+}
+
+
+/* ========================================
+   REVISIÓN CORRECTA
+======================================== */
+
+.eg-examen .eg-examen-revision-correcta {
+
+    background: #f0f7ed;
+
+    border-color: #278344;
+
+}
+
+.eg-examen .eg-examen-revision-correcta h3 {
+
+    color: #216b38;
+
+}
+
+
+/* ========================================
+   REVISIÓN INCORRECTA
+======================================== */
+
+.eg-examen .eg-examen-revision-incorrecta {
+
+    background: #fcf0ed;
+
+    border-color: #c96a5e;
+
+}
+
+.eg-examen .eg-examen-revision-incorrecta h3 {
+
+    color: #a13a2b;
+
+}
+
+
+/* ========================================
+   RESPUESTA DEL USUARIO
+======================================== */
+
+.eg-examen .eg-examen-tu-respuesta {
+
+    color: #12517c;
+
+    font-weight: 600;
+
+}
+
+.eg-examen .eg-examen-revision-incorrecta
+.eg-examen-tu-respuesta {
+
+    color: #a13a2b;
+
+}
+
+
+/* ========================================
+   RESPUESTA CORRECTA
+======================================== */
+
+.eg-examen .eg-examen-respuesta-correcta {
+
+    color: #216b38;
+
+    font-weight: 600;
+
+}
+
+
+/* ========================================
+   EXPLICACIÓN FORMATIVA
+======================================== */
+
+.eg-examen .eg-examen-explicacion {
+
+    padding: 12px;
+
+    background: #fffaf0;
+
+    border: 1px solid #dfcfad;
+    border-radius: 8px;
+
+    color: #795b2b;
+
+}
+
+
+/* ========================================
+   ACCESIBILIDAD Y FOCO
+======================================== */
+
+.eg-examen button:focus-visible,
+.eg-examen .eg-examen-opcion:focus-within {
+
+    outline: 3px solid #3269d3;
+
+    outline-offset: 3px;
+
+}
+
+
+/* ========================================
+   ANIMACIÓN DE RESULTADOS
+======================================== */
+
+@keyframes eg-examen-aparecer {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(8px) scale(0.98);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0) scale(1);
+
+    }
+
+}
+
+
+/* ========================================
+   ADAPTACIÓN AL CONTENEDOR
+======================================== */
+
+@container (max-width: 650px) {
+
+    .eg-examen .eg-examen-navegacion {
+
+        grid-template-columns: repeat(
+            6,
+            minmax(0, 1fr)
+        );
+
+    }
+
+    .eg-examen .eg-examen-informacion {
+
+        grid-template-columns: repeat(
+            2,
+            minmax(0, 1fr)
+        );
+
+    }
+
+    .eg-examen .eg-examen-regla {
+
+        min-height: 100px;
+
+    }
+
+}
+
+
+/* ========================================
+   ADAPTACIÓN A MÓVILES
+======================================== */
+
+@container (max-width: 420px) {
+
+    .eg-examen .eg-examen-cabecera {
+
+        padding: 16px 12px;
+
+    }
+
+    .eg-examen .eg-examen-medallon {
+
+        width: 70px;
+        height: 70px;
+
+    }
+
+    .eg-examen .eg-examen-titulo {
+
+        font-size: 24px;
+
+    }
+
+    .eg-examen .eg-examen-descripcion {
+
+        font-size: 15px;
+
+    }
+
+    .eg-examen .eg-examen-regla {
+
+        padding: 10px 6px;
+
+    }
+
+    .eg-examen .eg-examen-regla strong {
+
+        font-size: 20px;
+
+    }
+
+    .eg-examen .eg-examen-navegacion {
+
+        grid-template-columns: repeat(
+            4,
+            minmax(0, 1fr)
+        );
+
+        gap: 6px;
+
+    }
+
+    .eg-examen .eg-examen-pregunta {
+
+        padding: 12px;
+
+    }
+
+    .eg-examen .eg-examen-enunciado {
+
+        font-size: 19px;
+
+    }
+
+    .eg-examen .eg-examen-opcion {
+
+        gap: 8px;
+
+        padding: 10px;
+
+    }
+
+    .eg-examen .eg-examen-letra {
+
+        width: 28px;
+        height: 28px;
+
+        font-size: 13px;
+
+    }
+
+    .eg-examen .eg-examen-opcion-texto {
+
+        font-size: 15px;
+
+    }
+
+    .eg-examen .eg-examen-acciones {
+
+        gap: 8px;
+
+    }
+
+    .eg-examen .eg-examen-boton {
+
+        padding: 10px 12px;
+
+        font-size: 14px;
+
+    }
+
+    .eg-examen .eg-examen-resultado {
+
+        padding: 20px 12px;
+
+    }
+
+    .eg-examen .eg-examen-resultado h2 {
+
+        font-size: 22px;
+
+    }
+
+    .eg-examen .eg-examen-resultado-icono {
+
+        font-size: 48px;
+
+    }
+
+    .eg-examen .eg-examen-estadisticas {
+
+        gap: 6px;
+
+    }
+
+    .eg-examen .eg-examen-dato {
+
+        padding: 10px 5px;
+
+    }
+
+    .eg-examen .eg-examen-dato strong {
+
+        font-size: 22px;
+
+    }
+
+    .eg-examen .eg-examen-dato span {
+
+        font-size: 11px;
+
+    }
+
+    .eg-examen .eg-examen-acciones-resultado {
+
+        flex-direction: column;
+
+    }
+
+    .eg-examen .eg-examen-acciones-resultado button {
+
+        flex: auto;
+
+        width: 100%;
+
+    }
+
+    .eg-examen .eg-examen-revision-ficha {
+
+        padding: 12px;
+
+    }
+
+}
+
+
+/* ========================================
+   MOVIMIENTO REDUCIDO
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .eg-examen *,
+    .eg-examen *::before,
+    .eg-examen *::after {
+
+        animation: none !important;
+
+        transition: none !important;
+
+    }
+
+    .eg-examen .eg-examen-barra::-webkit-progress-value {
+
+        transition: none;
+
+    }
+
+    .eg-examen .eg-examen-boton:hover {
+
+        transform: none;
+
+    }
+
+}

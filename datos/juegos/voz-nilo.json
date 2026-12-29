@@ -1,0 +1,85 @@
+{
+    "titulo": "La voz del Nilo",
+    "descripcion": "Controla la intensidad de tu voz para hacer avanzar la embarcación por el Nilo.",
+    "iconoFinal": "🏆",
+    "textos": {
+        "ronda": "Ronda",
+        "puntos": "Puntos",
+        "iniciar": "Activar micrófono",
+        "calibrando": "Permanece en silencio durante un segundo.",
+        "preparado": "¡Preparado para navegar!",
+        "bajo": "Sube un poco la voz.",
+        "correcto": "¡Intensidad adecuada!",
+        "alto": "Baja un poco la voz.",
+        "continuar": "Continuar",
+        "acierto": "¡Has llegado al embarcadero!",
+        "error": "Vuelve a intentarlo.",
+        "sinMicro": "Continuar sin micrófono",
+        "errorMicro": "No se ha podido acceder al micrófono.",
+        "final": "¡Has completado la travesía!",
+        "resultado": "Aciertos al primer intento",
+        "tiempo": "Tiempo restante",
+        "distancia": "Distancia recorrida"
+    },
+    "configuracion": {
+        "calibracionMs": 1000,
+        "intensidadMinima": 25,
+        "intensidadMaxima": 75
+    },
+    "rondas": {
+        "adulto": [
+            {
+                "mensaje": "Buenos días, viajeros del Nilo.",
+                "duracion": 3,
+                "limite": 12
+            },
+            {
+                "mensaje": "La sabiduría comienza escuchando.",
+                "duracion": 4,
+                "limite": 15
+            },
+            {
+                "mensaje": "Escuchar a los demás nos ayuda a comprender sus ideas.",
+                "duracion": 5,
+                "limite": 18
+            },
+            {
+                "mensaje": "Antes de responder, debemos comprender lo que nuestro interlocutor quiere transmitir.",
+                "duracion": 6,
+                "limite": 20
+            },
+            {
+                "mensaje": "Una comunicación consciente requiere atención, respeto y una expresión clara de nuestras ideas.",
+                "duracion": 7,
+                "limite": 25
+            }
+        ],
+        "infantil": [
+            {
+                "mensaje": "Hola, amigo.",
+                "duracion": 2,
+                "limite": 10
+            },
+            {
+                "mensaje": "Vamos a navegar.",
+                "duracion": 3,
+                "limite": 12
+            },
+            {
+                "mensaje": "Me gusta escuchar.",
+                "duracion": 3,
+                "limite": 12
+            },
+            {
+                "mensaje": "Escucho antes de hablar.",
+                "duracion": 4,
+                "limite": 15
+            },
+            {
+                "mensaje": "Todos podemos aprender a escuchar.",
+                "duracion": 5,
+                "limite": 18
+            }
+        ]
+    }
+}

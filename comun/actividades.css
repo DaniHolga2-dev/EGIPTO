@@ -1,0 +1,1427 @@
+/* ========================================
+   VENTANA DE ACTIVIDADES
+======================================== */
+
+.eg-centro .eg-actividad {
+    box-sizing: border-box;
+    width: min(760px, calc(100% - 32px));
+    max-height: 85dvh;
+    margin: auto;
+    padding: 0;
+    border: 2px solid #c5a36a;
+    border-radius: 20px;
+    background: #fffaf0;
+    color: #12517c;
+    box-shadow: 0 20px 70px #0006;
+    overflow-x: hidden;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #c5a36a #f5eedf;
+    overscroll-behavior: contain;
+}
+
+.eg-centro .eg-actividad::backdrop {
+    background: rgba(8, 47, 76, 0.72);
+    backdrop-filter: blur(3px);
+}
+
+.eg-centro .eg-actividad[open] {
+    animation: eg-aparecer-actividad 0.25s ease-out;
+}
+
+
+/* ========================================
+   CABECERA FIJA
+======================================== */
+
+.eg-actividad .eg-actividad-cabecera {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 18px 22px;
+    background: linear-gradient(
+        135deg,
+        #12517c,
+        #082f4c
+    );
+    color: #ffffff;
+    border-bottom: 3px solid #c5a36a;
+    text-align: left;
+}
+
+.eg-actividad-cabecera > div {
+    flex: 1;
+    min-width: 0;
+}
+
+.eg-actividad .eg-actividad-cabecera h2 {
+    margin: 4px 0 0;
+    color: #ffffff;
+    font-family: Georgia, serif;
+    font-size: clamp(20px, 3vw, 28px);
+    font-weight: bold;
+    line-height: 1.2;
+    text-align: left;
+}
+
+.eg-actividad .eg-actividad-cabecera p {
+    margin: 0;
+    color: #e6c77e;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    text-align: left;
+}
+
+
+/* ========================================
+   MEDALLÓN
+======================================== */
+
+.eg-actividad .eg-actividad-medallon {
+    display: block;
+    width: 68px;
+    height: 68px;
+    object-fit: contain;
+    flex-shrink: 0;
+    filter: drop-shadow(0 3px 5px #0005);
+}
+
+
+/* ========================================
+   BOTÓN CERRAR
+======================================== */
+
+.eg-actividad .eg-actividad-cerrar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: auto;
+    padding: 0;
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+    border: 1px solid #c5a36a;
+    border-radius: 50%;
+    background: #fffaf0;
+    color: #12517c;
+    font-size: 26px;
+    line-height: 1;
+    cursor: pointer;
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+.eg-actividad-cerrar:hover {
+    background: #e6c77e;
+    transform: rotate(90deg);
+}
+
+.eg-actividad-cerrar:focus-visible {
+    outline: 3px solid #e6c77e;
+    outline-offset: 3px;
+}
+
+
+/* ========================================
+   CONTENIDO
+======================================== */
+
+.eg-actividad .eg-actividad-cuerpo {
+    padding: 22px;
+    text-align: left;
+    font-size: 16px;
+    line-height: 1.55;
+}
+
+.eg-actividad-cuerpo p {
+    margin: 0 0 14px;
+}
+
+.eg-actividad-cuerpo > p:first-child {
+    font-weight: 600;
+}
+
+
+/* ========================================
+   FICHAS FORMATIVAS
+======================================== */
+
+.eg-actividad .eg-actividad-ficha {
+    padding: 16px 18px;
+    margin: 12px 0;
+    border: 1px solid #c5a36a;
+    border-left: 4px solid #c5a36a;
+    border-radius: 12px;
+    background: #f5eedf;
+    transition:
+        background 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.eg-actividad-ficha:hover {
+    background: #f9f2e3;
+    box-shadow: 0 4px 12px #12517c12;
+}
+
+.eg-actividad .eg-actividad-ficha h3 {
+    margin: 0 0 8px;
+    color: #12517c;
+    font-family: Georgia, serif;
+    font-size: 20px;
+    text-align: left;
+}
+
+.eg-actividad-ficha p {
+    margin: 6px 0;
+}
+
+.eg-actividad-ficha video {
+    display: block;
+    width: 100%;
+    margin-top: 12px;
+    border-radius: 10px;
+    background: #082f4c;
+}
+
+.eg-actividad .eg-actividad-pendiente {
+    color: #795b2b;
+    font-size: 14px;
+    font-style: italic;
+}
+
+
+/* ========================================
+   ESTATUA - VÍDEOS FORMATIVOS
+======================================== */
+
+.eg-actividad .eg-videos {
+    display: grid;
+    gap: 16px;
+    margin-top: 20px;
+}
+
+
+/* ========================================
+   PROGRESO DE LOS VÍDEOS
+======================================== */
+
+.eg-actividad .eg-videos-progreso {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 16px 18px;
+    background: #f0e5cf;
+    border: 1px solid #c5a36a;
+    border-radius: 12px;
+    transition:
+        background 0.25s ease,
+        border-color 0.25s ease;
+}
+
+.eg-actividad .eg-videos-contador {
+    display: block;
+    color: #12517c;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.eg-actividad .eg-videos-barra {
+    display: block;
+    width: 100%;
+    height: 12px;
+    overflow: hidden;
+    appearance: none;
+    -webkit-appearance: none;
+    border: 0;
+    border-radius: 20px;
+    background: #dfcfad;
+}
+
+.eg-videos-barra::-webkit-progress-bar {
+    background: #dfcfad;
+    border-radius: 20px;
+}
+
+.eg-videos-barra::-webkit-progress-value {
+    background: linear-gradient(
+        90deg,
+        #12517c,
+        #3269d3
+    );
+    border-radius: 20px;
+    transition: width 0.3s ease;
+}
+
+.eg-videos-barra::-moz-progress-bar {
+    background: linear-gradient(
+        90deg,
+        #12517c,
+        #3269d3
+    );
+    border-radius: 20px;
+}
+
+.eg-actividad .eg-videos-mensaje {
+    margin: 0;
+    color: #795b2b;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+
+/* ========================================
+   TODOS LOS VÍDEOS COMPLETADOS
+======================================== */
+
+.eg-actividad .eg-videos-completados {
+    background: #eaf5e9;
+    border-color: #278344;
+}
+
+.eg-videos-completados .eg-videos-contador {
+    color: #216b38;
+}
+
+.eg-videos-completados .eg-videos-mensaje {
+    color: #216b38;
+    font-weight: 600;
+}
+
+.eg-videos-completados
+.eg-videos-barra::-webkit-progress-value {
+    background: linear-gradient(
+        90deg,
+        #216b38,
+        #278344
+    );
+}
+
+.eg-videos-completados
+.eg-videos-barra::-moz-progress-bar {
+    background: linear-gradient(
+        90deg,
+        #216b38,
+        #278344
+    );
+}
+
+
+/* ========================================
+   FICHA INDIVIDUAL DE VÍDEO
+======================================== */
+
+.eg-actividad .eg-video-ficha {
+    min-width: 0;
+    margin: 0;
+    padding: 18px;
+    border-radius: 14px;
+}
+
+.eg-actividad .eg-video-cabecera {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+.eg-actividad .eg-video-informacion {
+    flex: 1;
+    min-width: 0;
+}
+
+.eg-actividad .eg-video-categoria {
+    display: block;
+    margin-bottom: 5px;
+    color: #795b2b;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.eg-actividad .eg-video-ficha h3 {
+    margin: 0;
+    font-family: Georgia, serif;
+    font-size: 21px;
+    line-height: 1.3;
+    overflow-wrap: anywhere;
+}
+
+.eg-actividad .eg-video-descripcion {
+    margin: 0 0 14px;
+    color: #12517c;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+
+/* ========================================
+   CHECK INDIVIDUAL DE VÍDEO
+======================================== */
+
+.eg-actividad .eg-video-check {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 32px;
+    height: 32px;
+    border: 2px solid #ffffff;
+    border-radius: 50%;
+    background: #278344;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: bold;
+    box-shadow: 0 2px 6px #27834435;
+    animation: eg-aparecer-check 0.25s ease-out;
+}
+
+.eg-actividad .eg-video-check[hidden] {
+    display: none;
+}
+
+.eg-actividad .eg-video-completado {
+    background: #f0f7ed;
+    border-color: #278344;
+    border-left-color: #278344;
+}
+
+.eg-actividad .eg-video-completado:hover {
+    background: #eaf5e9;
+}
+
+
+/* ========================================
+   CONTENEDOR DEL REPRODUCTOR
+======================================== */
+
+.eg-actividad .eg-video-reproductor {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    min-height: 200px;
+    margin-top: 14px;
+    overflow: hidden;
+    isolation: isolate;
+    border: 1px solid #c5a36a;
+    border-radius: 12px;
+    background: #082f4c;
+    box-shadow: 0 4px 12px #082f4c20;
+}
+
+
+/* ========================================
+   PORTADA DEL VÍDEO
+======================================== */
+
+.eg-actividad .eg-video-portada {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: #082f4c;
+    color: #ffffff;
+    font-family: inherit;
+    cursor: pointer;
+    overflow: hidden;
+}
+
+.eg-actividad .eg-video-portada::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(
+        180deg,
+        #0001,
+        #0002 50%,
+        #0009
+    );
+    pointer-events: none;
+}
+
+
+/* ========================================
+   MINIATURA DE YOUTUBE
+======================================== */
+
+.eg-actividad .eg-video-miniatura {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.35s ease;
+    pointer-events: none;
+}
+
+.eg-actividad
+.eg-video-portada:hover
+.eg-video-miniatura {
+    transform: scale(1.035);
+}
+
+
+/* ========================================
+   BOTÓN DE REPRODUCCIÓN
+======================================== */
+
+.eg-actividad .eg-video-play {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    place-items: center;
+    width: 76px;
+    height: 54px;
+    padding-left: 4px;
+    border-radius: 15px;
+    background: #ff0033;
+    color: #ffffff;
+    font-size: 28px;
+    line-height: 1;
+    box-shadow: 0 5px 20px #0006;
+    transition:
+        transform 0.2s ease,
+        background 0.2s ease;
+    pointer-events: none;
+}
+
+.eg-actividad
+.eg-video-portada:hover
+.eg-video-play {
+    transform: scale(1.1);
+    background: #e6002d;
+}
+
+.eg-actividad
+.eg-video-portada:active
+.eg-video-play {
+    transform: scale(0.96);
+}
+
+
+/* ========================================
+   ETIQUETA VER VÍDEO
+======================================== */
+
+.eg-actividad .eg-video-etiqueta {
+    position: relative;
+    z-index: 2;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 14px;
+    border: 1px solid #ffffff40;
+    border-radius: 20px;
+    background: #0009;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    pointer-events: none;
+}
+
+
+/* ========================================
+   REPRODUCTOR YOUTUBE INTEGRADO
+======================================== */
+
+.eg-actividad .eg-video-iframe {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    background: #000000;
+}
+
+
+/* ========================================
+   REPRODUCTOR DE VÍDEOS LOCALES
+======================================== */
+
+.eg-actividad .eg-video-local {
+    display: block;
+    width: 100%;
+    max-height: 400px;
+    aspect-ratio: 16 / 9;
+    margin-top: 14px;
+    border: 1px solid #c5a36a;
+    border-radius: 12px;
+    background: #082f4c;
+}
+
+
+/* ========================================
+   ACCIONES DEL VÍDEO
+======================================== */
+
+.eg-actividad .eg-video-acciones {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 14px;
+}
+
+.eg-actividad .eg-video-enlace {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 10px 16px;
+    border: 1px solid #c5a36a;
+    border-radius: 9px;
+    background: #12517c;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+.eg-actividad .eg-video-enlace:hover {
+    background: #082f4c;
+    transform: translateY(-1px);
+}
+
+.eg-actividad .eg-video-enlace:active {
+    transform: translateY(0);
+}
+
+
+/* ========================================
+   ESTADO DE VÍDEO ABIERTO
+======================================== */
+
+.eg-actividad .eg-video-estado {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 7px 12px;
+    border: 1px solid #a9d1ac;
+    border-radius: 20px;
+    background: #eaf5e9;
+    color: #216b38;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.eg-actividad .eg-video-estado[hidden] {
+    display: none;
+}
+
+
+/* ========================================
+   AVISO DE REPRODUCCIÓN
+======================================== */
+
+.eg-actividad .eg-video-aviso {
+    margin: 10px 0 0;
+    color: #795b2b;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+
+/* ========================================
+   ACCESIBILIDAD DE LOS VÍDEOS
+======================================== */
+
+.eg-actividad .eg-video-portada:focus-visible {
+    outline: 3px solid #e6c77e;
+    outline-offset: -5px;
+}
+
+.eg-actividad .eg-video-enlace:focus-visible,
+.eg-actividad .eg-video-iframe:focus-visible,
+.eg-actividad .eg-video-local:focus-visible {
+    outline: 3px solid #3269d3;
+    outline-offset: 3px;
+}
+
+
+/* ========================================
+   BIBLIOTECA
+======================================== */
+
+.eg-actividad .eg-biblioteca {
+    display: grid;
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.eg-actividad .eg-recurso {
+    padding: 18px;
+    background: #f5eedf;
+    border: 1px solid #c5a36a;
+    border-left: 4px solid #c5a36a;
+    border-radius: 14px;
+    transition:
+        background 0.2s ease,
+        box-shadow 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.eg-actividad .eg-recurso:hover {
+    background: #f9f2e3;
+    box-shadow: 0 4px 12px #12517c12;
+}
+
+
+/* ========================================
+   PROGRESO DE LA BIBLIOTECA
+======================================== */
+
+.eg-actividad .eg-biblioteca-progreso {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 16px 18px;
+    background: #f0e5cf;
+    border: 1px solid #c5a36a;
+    border-radius: 12px;
+    transition:
+        background 0.25s ease,
+        border-color 0.25s ease;
+}
+
+.eg-actividad .eg-biblioteca-contador {
+    display: block;
+    color: #12517c;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.eg-actividad .eg-biblioteca-barra {
+    display: block;
+    width: 100%;
+    height: 12px;
+    overflow: hidden;
+    appearance: none;
+    -webkit-appearance: none;
+    border: 0;
+    border-radius: 20px;
+    background: #dfcfad;
+}
+
+.eg-biblioteca-barra::-webkit-progress-bar {
+    background: #dfcfad;
+    border-radius: 20px;
+}
+
+.eg-biblioteca-barra::-webkit-progress-value {
+    background: linear-gradient(
+        90deg,
+        #12517c,
+        #3269d3
+    );
+    border-radius: 20px;
+    transition: width 0.3s ease;
+}
+
+.eg-biblioteca-barra::-moz-progress-bar {
+    background: linear-gradient(
+        90deg,
+        #12517c,
+        #3269d3
+    );
+    border-radius: 20px;
+}
+
+.eg-actividad .eg-biblioteca-mensaje {
+    margin: 0;
+    color: #795b2b;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+
+/* ========================================
+   BIBLIOTECA COMPLETADA
+======================================== */
+
+.eg-actividad .eg-biblioteca-completada {
+    background: #eaf5e9;
+    border-color: #278344;
+}
+
+.eg-biblioteca-completada
+.eg-biblioteca-contador {
+    color: #216b38;
+}
+
+.eg-biblioteca-completada
+.eg-biblioteca-mensaje {
+    color: #216b38;
+    font-weight: 600;
+}
+
+.eg-biblioteca-completada
+.eg-biblioteca-barra::-webkit-progress-value {
+    background: linear-gradient(
+        90deg,
+        #216b38,
+        #278344
+    );
+}
+
+.eg-biblioteca-completada
+.eg-biblioteca-barra::-moz-progress-bar {
+    background: linear-gradient(
+        90deg,
+        #216b38,
+        #278344
+    );
+}
+
+
+/* ========================================
+   CABECERA DE LOS RECURSOS
+======================================== */
+
+.eg-actividad .eg-recurso-cabecera {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 12px;
+}
+
+.eg-actividad .eg-recurso-icono {
+    width: 54px;
+    height: 54px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.eg-actividad .eg-recurso-informacion {
+    flex: 1;
+    min-width: 0;
+}
+
+.eg-actividad .eg-recurso-categoria {
+    display: block;
+    color: #795b2b;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.eg-actividad .eg-recurso h3 {
+    margin: 4px 0 0;
+    color: #12517c;
+    font-family: Georgia, serif;
+    font-size: 21px;
+    line-height: 1.25;
+    text-align: left;
+}
+
+
+/* ========================================
+   CHECK DE LECTURA COMPLETADA
+======================================== */
+
+.eg-actividad .eg-recurso-check {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 30px;
+    height: 30px;
+    border: 2px solid #ffffff;
+    border-radius: 50%;
+    background: #278344;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: bold;
+    box-shadow: 0 2px 6px #27834435;
+    animation: eg-aparecer-check 0.25s ease-out;
+}
+
+.eg-actividad .eg-recurso-check[hidden] {
+    display: none;
+}
+
+.eg-actividad .eg-recurso-completado {
+    background: #f0f7ed;
+    border-color: #278344;
+    border-left-color: #278344;
+}
+
+.eg-actividad .eg-recurso-completado:hover {
+    background: #eaf5e9;
+}
+
+
+/* ========================================
+   METADATOS
+======================================== */
+
+.eg-actividad .eg-recurso-metadatos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.eg-actividad .eg-recurso-metadatos span {
+    padding: 4px 10px;
+    background: #e8dcc1;
+    color: #795b2b;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+
+/* ========================================
+   LECTURA DESPLEGABLE
+======================================== */
+
+.eg-actividad .eg-recurso-desplegable {
+    margin-top: 14px;
+}
+
+.eg-actividad .eg-recurso-leer {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 44px;
+    padding: 10px 16px;
+    border: 1px solid #c5a36a;
+    border-radius: 9px;
+    background: #12517c;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+}
+
+.eg-recurso-leer::-webkit-details-marker {
+    display: none;
+}
+
+.eg-recurso-leer::after {
+    content: "+";
+    font-size: 20px;
+    color: #e6c77e;
+}
+
+.eg-recurso-desplegable[open]
+.eg-recurso-leer::after {
+    content: "−";
+}
+
+.eg-actividad .eg-recurso-leer:hover {
+    background: #082f4c;
+}
+
+.eg-actividad .eg-recurso-lectura {
+    padding: 16px;
+    margin-top: 10px;
+    background: #fffaf0;
+    border: 1px solid #d9c7a0;
+    border-radius: 9px;
+    line-height: 1.7;
+}
+
+.eg-recurso-lectura p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* ========================================
+   BOTÓN MARCAR COMO LEÍDO
+======================================== */
+
+.eg-actividad .eg-recurso-completar {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 46px;
+    margin-top: 18px;
+    padding: 12px 16px;
+    border: 1px solid #12517c;
+    border-radius: 9px;
+    background: #12517c;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.eg-actividad
+.eg-recurso-completar:hover:not(:disabled) {
+    background: #3269d3;
+    border-color: #3269d3;
+    transform: translateY(-1px);
+}
+
+.eg-actividad
+.eg-recurso-completar:active:not(:disabled) {
+    transform: translateY(0);
+}
+
+.eg-actividad
+.eg-recurso-completar:focus-visible {
+    outline: 3px solid #3269d3;
+    outline-offset: 3px;
+}
+
+.eg-actividad .eg-recurso-completar:disabled {
+    background: #278344;
+    border-color: #278344;
+    color: #ffffff;
+    cursor: default;
+    opacity: 1;
+    transform: none;
+}
+
+
+/* ========================================
+   BOTONES DE DOCUMENTOS
+======================================== */
+
+.eg-actividad .eg-recurso-acciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 14px;
+}
+
+.eg-actividad .eg-recurso-boton {
+    box-sizing: border-box;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 10px 16px;
+    border: 1px solid #c5a36a;
+    border-radius: 9px;
+    background: #12517c;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.eg-actividad .eg-recurso-boton:hover {
+    background: #082f4c;
+}
+
+.eg-actividad .eg-recurso-secundario {
+    background: #fffaf0;
+    color: #12517c;
+}
+
+.eg-actividad .eg-recurso-secundario:hover {
+    background: #e8dcc1;
+}
+
+.eg-actividad .eg-recurso-leer:focus-visible,
+.eg-actividad .eg-recurso-boton:focus-visible {
+    outline: 3px solid #3269d3;
+    outline-offset: 3px;
+}
+
+
+/* ========================================
+   ORÁCULO - CONSEJOS Y CURIOSIDADES
+======================================== */
+
+.eg-actividad .eg-oraculo-lista {
+    display: grid;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+
+/* TARJETAS */
+
+.eg-actividad .eg-oraculo-tarjeta {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 15px;
+    border: 1px solid #c5a36a;
+    border-radius: 12px;
+    background: #f5eedf;
+}
+
+
+/* ICONOS */
+
+.eg-actividad .eg-oraculo-icono {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 44px;
+    height: 44px;
+    border-radius: 8px;
+    background: #e8d5ae;
+    font-size: 24px;
+}
+
+
+/* CONTENIDO DE LA TARJETA */
+
+.eg-actividad .eg-oraculo-texto {
+    flex: 1;
+    min-width: 0;
+}
+
+
+/* CATEGORÍA */
+
+.eg-actividad .eg-oraculo-categoria {
+    color: #795b2b;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+
+/* TÍTULO */
+
+.eg-actividad .eg-oraculo-texto h3 {
+    margin: 4px 0 6px;
+    color: #12517c;
+    font-size: 18px;
+    text-align: left;
+}
+
+
+/* DESCRIPCIÓN */
+
+.eg-actividad .eg-oraculo-texto p {
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+
+/* ========================================
+   BARRA DE DESPLAZAMIENTO
+======================================== */
+
+.eg-actividad::-webkit-scrollbar {
+    width: 8px;
+}
+
+.eg-actividad::-webkit-scrollbar-track {
+    background: #f5eedf;
+}
+
+.eg-actividad::-webkit-scrollbar-thumb {
+    background: #c5a36a;
+    border: 2px solid #f5eedf;
+    border-radius: 10px;
+}
+
+.eg-actividad::-webkit-scrollbar-thumb:hover {
+    background: #a8864c;
+}
+
+
+/* ========================================
+   ANIMACIÓN DE APERTURA
+======================================== */
+
+@keyframes eg-aparecer-actividad {
+
+    from {
+        opacity: 0;
+        transform: translateY(12px) scale(0.98);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+
+}
+
+
+/* ========================================
+   ANIMACIÓN DEL CHECK
+======================================== */
+
+@keyframes eg-aparecer-check {
+
+    from {
+        opacity: 0;
+        transform: scale(0.6);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+}
+
+
+/* ========================================
+   ADAPTACIÓN A MÓVILES
+======================================== */
+
+@media (max-width: 600px) {
+
+    .eg-centro .eg-actividad {
+        width: calc(100% - 20px);
+        max-height: 90dvh;
+        border-radius: 15px;
+    }
+
+    .eg-actividad .eg-actividad-cabecera {
+        padding: 14px 12px;
+        gap: 10px;
+    }
+
+    .eg-actividad .eg-actividad-medallon {
+        width: 48px;
+        height: 48px;
+    }
+
+    .eg-actividad .eg-actividad-cabecera h2 {
+        font-size: 19px;
+    }
+
+    .eg-actividad .eg-actividad-cabecera p {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .eg-actividad .eg-actividad-cuerpo {
+        padding: 15px;
+        font-size: 15px;
+    }
+
+    .eg-actividad .eg-actividad-ficha {
+        padding: 13px;
+    }
+
+    .eg-actividad .eg-actividad-ficha h3 {
+        font-size: 17px;
+    }
+
+
+    /* VÍDEOS */
+
+    .eg-actividad .eg-videos {
+        gap: 12px;
+        margin-top: 16px;
+    }
+
+    .eg-actividad .eg-videos-progreso {
+        padding: 13px;
+    }
+
+    .eg-actividad .eg-videos-contador {
+        font-size: 15px;
+    }
+
+    .eg-actividad .eg-videos-mensaje {
+        font-size: 13px;
+    }
+
+    .eg-actividad .eg-video-ficha {
+        padding: 12px;
+    }
+
+    .eg-actividad .eg-video-ficha h3 {
+        font-size: 17px;
+    }
+
+    .eg-actividad .eg-video-descripcion {
+        font-size: 14px;
+    }
+
+    .eg-actividad .eg-video-check {
+        width: 26px;
+        height: 26px;
+        font-size: 15px;
+    }
+
+    .eg-actividad .eg-video-reproductor {
+        border-radius: 9px;
+        margin-top: 10px;
+    }
+
+    .eg-actividad .eg-video-play {
+        width: 64px;
+        height: 46px;
+        border-radius: 12px;
+        font-size: 23px;
+    }
+
+    .eg-actividad .eg-video-etiqueta {
+        font-size: 12px;
+    }
+
+    .eg-actividad .eg-video-acciones {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+    }
+
+    .eg-actividad .eg-video-enlace {
+        width: 100%;
+        min-height: 44px;
+    }
+
+    .eg-actividad .eg-video-estado {
+        align-self: flex-start;
+        font-size: 12px;
+    }
+
+    .eg-actividad .eg-video-aviso {
+        font-size: 12px;
+    }
+
+
+    /* BIBLIOTECA */
+
+    .eg-actividad .eg-recurso {
+        padding: 13px;
+    }
+
+    .eg-actividad .eg-recurso-icono {
+        width: 42px;
+        height: 42px;
+    }
+
+    .eg-actividad .eg-recurso h3 {
+        font-size: 17px;
+    }
+
+    .eg-actividad .eg-recurso-cabecera {
+        gap: 10px;
+    }
+
+    .eg-actividad .eg-recurso-acciones {
+        flex-direction: column;
+    }
+
+    .eg-actividad .eg-recurso-lectura {
+        padding: 12px;
+    }
+
+    .eg-actividad .eg-biblioteca-progreso {
+        padding: 13px;
+    }
+
+    .eg-actividad .eg-biblioteca-contador {
+        font-size: 15px;
+    }
+
+    .eg-actividad .eg-biblioteca-mensaje {
+        font-size: 13px;
+    }
+
+    .eg-actividad .eg-recurso-check {
+        width: 26px;
+        height: 26px;
+        font-size: 15px;
+    }
+
+    .eg-actividad .eg-recurso-completar {
+        min-height: 46px;
+        font-size: 14px;
+    }
+
+
+    /* ORÁCULO */
+
+    .eg-actividad .eg-oraculo-tarjeta {
+        padding: 12px;
+        gap: 10px;
+    }
+
+    .eg-actividad .eg-oraculo-texto h3 {
+        font-size: 16px;
+    }
+
+}
+
+
+/* ========================================
+   ACCESIBILIDAD - MOVIMIENTO REDUCIDO
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .eg-centro .eg-actividad[open],
+    .eg-actividad .eg-recurso-check,
+    .eg-actividad .eg-video-check {
+        animation: none;
+    }
+
+    .eg-actividad-cerrar,
+    .eg-actividad-ficha,
+    .eg-recurso,
+    .eg-recurso-completar,
+    .eg-biblioteca-progreso,
+    .eg-videos-progreso,
+    .eg-video-miniatura,
+    .eg-video-play,
+    .eg-video-enlace {
+        transition: none;
+    }
+
+    .eg-biblioteca-barra::-webkit-progress-value,
+    .eg-videos-barra::-webkit-progress-value {
+        transition: none;
+    }
+
+    .eg-actividad-cerrar:hover {
+        transform: none;
+    }
+
+    .eg-actividad
+    .eg-recurso-completar:hover:not(:disabled) {
+        transform: none;
+    }
+
+    .eg-actividad
+    .eg-video-portada:hover
+    .eg-video-miniatura,
+
+    .eg-actividad
+    .eg-video-portada:hover
+    .eg-video-play,
+
+    .eg-actividad
+    .eg-video-portada:active
+    .eg-video-play,
+
+    .eg-actividad
+    .eg-video-enlace:hover {
+        transform: none;
+    }
+
+}
